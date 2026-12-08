@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Lộ trình AI Engineer 2027",
+  title: { default: "Lộ trình AI Engineer 2027", template: "%s · Lộ trình AI Engineer" },
   description: "Theo dõi lộ trình 18 bước, 365 ngày để trở thành AI Engineer.",
 };
 
@@ -19,7 +20,30 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi">
-      <body className={`${inter.variable} antialiased`}>{children}</body>
+      <body className={`${inter.variable} antialiased`}>
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-emerald-600 focus:px-3 focus:py-2 focus:text-white"
+        >
+          Bỏ qua tới nội dung
+        </a>
+        <header className="border-b border-neutral-200 dark:border-neutral-800">
+          <nav
+            aria-label="Chính"
+            className="mx-auto flex max-w-5xl items-center gap-6 px-4 py-3 text-sm"
+          >
+            <Link href="/" className="font-semibold">
+              AI Engineer 2027
+            </Link>
+            <Link href="/" className="text-neutral-600 hover:underline dark:text-neutral-400">
+              Lộ trình
+            </Link>
+          </nav>
+        </header>
+        <main id="main" className="mx-auto max-w-5xl px-4 py-8">
+          {children}
+        </main>
+      </body>
     </html>
   );
 }
