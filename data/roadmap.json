@@ -1,0 +1,3298 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "no": 1,
+      "name": "Toán học và kiến thức nền tảng",
+      "track": "research",
+      "topics": [
+        "Đại số tuyến tính",
+        "Giải tích",
+        "Xác suất và thống kê",
+        "Tối ưu hóa",
+        "Toán học rời rạc"
+      ],
+      "dayStart": 1,
+      "dayEnd": 20,
+      "notes": []
+    },
+    {
+      "no": 2,
+      "name": "Kiến thức lập trình cơ bản",
+      "track": "both",
+      "topics": [
+        "Python và SQL",
+        "Cấu trúc dữ liệu và giải thuật",
+        "Lập trình hướng đối tượng",
+        "Git và GitHub",
+        "Linux và Command Line"
+      ],
+      "dayStart": 21,
+      "dayEnd": 40,
+      "notes": []
+    },
+    {
+      "no": 3,
+      "name": "Python ứng dụng trong AI",
+      "track": "both",
+      "topics": [
+        "NumPy, Pandas",
+        "Matplotlib, Scikit-learn",
+        "Jupyter Notebook",
+        "Xây dựng API bằng Python"
+      ],
+      "dayStart": 41,
+      "dayEnd": 54,
+      "notes": []
+    },
+    {
+      "no": 4,
+      "name": "Kỹ thuật dữ liệu (Data Engineering)",
+      "track": "both",
+      "topics": [
+        "Thu thập, làm sạch, tiền xử lý",
+        "ETL/ELT",
+        "Data Warehouse",
+        "Feature Engineering"
+      ],
+      "dayStart": 55,
+      "dayEnd": 68,
+      "notes": []
+    },
+    {
+      "no": 5,
+      "name": "Machine Learning",
+      "track": "research",
+      "topics": [
+        "Supervised, Unsupervised, Reinforcement Learning",
+        "Hồi quy, phân loại, phân cụm",
+        "Đánh giá mô hình",
+        "Hyperparameter Tuning"
+      ],
+      "dayStart": 69,
+      "dayEnd": 92,
+      "notes": []
+    },
+    {
+      "no": 6,
+      "name": "Deep Learning",
+      "track": "research",
+      "topics": [
+        "Mạng nơ-ron nhân tạo",
+        "CNN, RNN, LSTM",
+        "Transformer",
+        "PyTorch và TensorFlow",
+        "Tính toán bằng GPU"
+      ],
+      "dayStart": 93,
+      "dayEnd": 116,
+      "notes": []
+    },
+    {
+      "no": 7,
+      "name": "Xử lý ngôn ngữ tự nhiên (NLP)",
+      "track": "both",
+      "topics": [
+        "Tokenization",
+        "Word Embeddings",
+        "Attention",
+        "Transformer",
+        "Phân loại văn bản",
+        "NER",
+        "Semantic Search"
+      ],
+      "dayStart": 117,
+      "dayEnd": 132,
+      "notes": []
+    },
+    {
+      "no": 8,
+      "name": "Mô hình ngôn ngữ lớn (LLM)",
+      "track": "builder",
+      "topics": [
+        "Nền tảng LLM",
+        "Kiến trúc GPT",
+        "LLM mã nguồn mở",
+        "Prompt Engineering",
+        "Context Window và Token",
+        "Fine-tuning",
+        "Quantization"
+      ],
+      "dayStart": 133,
+      "dayEnd": 152,
+      "notes": []
+    },
+    {
+      "no": 9,
+      "name": "Generative AI – AI tạo sinh",
+      "track": "both",
+      "topics": [
+        "Tạo văn bản, hình ảnh, âm thanh, video",
+        "Diffusion Models",
+        "Multimodal AI",
+        "Vision-Language Models"
+      ],
+      "dayStart": 153,
+      "dayEnd": 164,
+      "notes": []
+    },
+    {
+      "no": 10,
+      "name": "Xây dựng hệ thống RAG",
+      "track": "builder",
+      "topics": [
+        "Xử lý tài liệu",
+        "Embeddings",
+        "Vector Database",
+        "Chunking",
+        "Retrieval Strategies",
+        "Reranking",
+        "Hybrid Search",
+        "RAG Evaluation"
+      ],
+      "dayStart": 165,
+      "dayEnd": 184,
+      "notes": []
+    },
+    {
+      "no": 11,
+      "name": "AI Agents – Xây dựng hệ thống AI tự động",
+      "track": "builder",
+      "topics": [
+        "Kiến trúc AI Agent",
+        "Tool/Function Calling",
+        "Agent Memory",
+        "Planning và Reasoning",
+        "Multi-Agent",
+        "MCP",
+        "Orchestration"
+      ],
+      "dayStart": 185,
+      "dayEnd": 204,
+      "notes": []
+    },
+    {
+      "no": 12,
+      "name": "Framework và thư viện AI",
+      "track": "builder",
+      "topics": [
+        "LangChain",
+        "LangGraph",
+        "LlamaIndex",
+        "Hugging Face",
+        "Transformers",
+        "vLLM",
+        "Ollama"
+      ],
+      "dayStart": 205,
+      "dayEnd": 218,
+      "notes": [
+        "⚠️ Không cần thành thạo mọi framework. Hiểu cách chọn và dùng đúng công cụ."
+      ]
+    },
+    {
+      "no": 13,
+      "name": "Vector Database và lưu trữ dữ liệu",
+      "track": "builder",
+      "topics": [
+        "Pinecone",
+        "Weaviate",
+        "Milvus",
+        "Chroma",
+        "Qdrant",
+        "PostgreSQL + pgvector"
+      ],
+      "dayStart": 219,
+      "dayEnd": 228,
+      "notes": [
+        "⚠️ Không cần học cả 6 vector database. Chọn 1–2 loại phù hợp, các ngày còn lại dùng để đọc so sánh."
+      ]
+    },
+    {
+      "no": 14,
+      "name": "Backend và API dành cho AI",
+      "track": "builder",
+      "topics": [
+        "FastAPI và Flask",
+        "REST API",
+        "WebSockets",
+        "Xác thực người dùng",
+        "Background Tasks",
+        "Streaming Responses"
+      ],
+      "dayStart": 229,
+      "dayEnd": 242,
+      "notes": []
+    },
+    {
+      "no": 15,
+      "name": "MLOps và LLMOps",
+      "track": "builder",
+      "topics": [
+        "Theo dõi thử nghiệm",
+        "Quản lý phiên bản mô hình",
+        "MLflow và DVC",
+        "Model Monitoring",
+        "CI/CD",
+        "Model Evaluation",
+        "Observability"
+      ],
+      "dayStart": 243,
+      "dayEnd": 256,
+      "notes": []
+    },
+    {
+      "no": 16,
+      "name": "Hạ tầng và triển khai AI",
+      "track": "builder",
+      "topics": [
+        "Docker",
+        "Kubernetes",
+        "Cloud Computing",
+        "GPU Infrastructure",
+        "Model Serving",
+        "Distributed Training",
+        "Ray",
+        "AWS, Azure, GCP"
+      ],
+      "dayStart": 257,
+      "dayEnd": 274,
+      "notes": []
+    },
+    {
+      "no": 17,
+      "name": "Bảo mật và quản trị AI",
+      "track": "both",
+      "topics": [
+        "Prompt Injection",
+        "Quyền riêng tư dữ liệu",
+        "Model Security",
+        "AI Red Teaming",
+        "Guardrails",
+        "Responsible AI",
+        "AI Governance"
+      ],
+      "dayStart": 275,
+      "dayEnd": 286,
+      "notes": []
+    },
+    {
+      "no": 18,
+      "name": "Xây dựng các dự án AI thực tế",
+      "track": "builder",
+      "topics": [
+        "Chatbot AI",
+        "Trợ lý RAG tài liệu doanh nghiệp",
+        "Trợ lý lập trình AI",
+        "Hệ thống đề xuất",
+        "AI Agent nghiên cứu thông tin"
+      ],
+      "dayStart": 287,
+      "dayEnd": 365,
+      "notes": [
+        "🎯 Đây là bước quan trọng nhất: mỗi dự án phải có sản phẩm chạy được, có người dùng thật và số liệu."
+      ]
+    }
+  ],
+  "days": [
+    {
+      "dayNo": 1,
+      "stepNo": 1,
+      "title": "Vector và ma trận",
+      "learn": "Vector, ma trận, cộng/nhân vô hướng, shape",
+      "practice": "Tạo và thao tác ma trận bằng NumPy",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 2,
+      "stepNo": 1,
+      "title": "Nhân ma trận và chuyển vị",
+      "learn": "Tích vô hướng, matmul, transpose, ý nghĩa hình học",
+      "practice": "Tự cài hàm matmul không dùng thư viện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 3,
+      "stepNo": 1,
+      "title": "Định thức và ma trận nghịch đảo",
+      "learn": "Determinant, inverse, ma trận suy biến",
+      "practice": "Giải hệ phương trình tuyến tính bằng NumPy",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 4,
+      "stepNo": 1,
+      "title": "Không gian vector và hạng",
+      "learn": "Độc lập tuyến tính, cơ sở, rank",
+      "practice": "Kiểm tra rank và độc lập tuyến tính của tập vector",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 5,
+      "stepNo": 1,
+      "title": "Trị riêng và vector riêng",
+      "learn": "Eigenvalue, eigenvector, chéo hóa",
+      "practice": "Tính và trực quan hóa eigenvector",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 6,
+      "stepNo": 1,
+      "title": "SVD và nền tảng PCA",
+      "learn": "SVD, low-rank approximation",
+      "practice": "Nén ảnh bằng SVD, so sánh các mức rank",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 7,
+      "stepNo": 1,
+      "title": "Giải tích: đạo hàm",
+      "learn": "Đạo hàm, quy tắc tính, ý nghĩa độ dốc",
+      "practice": "Tính đạo hàm số bằng Python, so với đạo hàm giải tích",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 8,
+      "stepNo": 1,
+      "title": "Đạo hàm riêng và gradient",
+      "learn": "Partial derivative, gradient, hướng giảm nhanh nhất",
+      "practice": "Vẽ trường gradient của hàm hai biến",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 9,
+      "stepNo": 1,
+      "title": "Quy tắc chuỗi",
+      "learn": "Chain rule, đồ thị tính toán",
+      "practice": "Tính tay backprop cho một neuron",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 10,
+      "stepNo": 1,
+      "title": "Tích phân cơ bản",
+      "learn": "Tích phân xác định, diện tích dưới đường cong",
+      "practice": "Xấp xỉ tích phân bằng tổng Riemann",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 11,
+      "stepNo": 1,
+      "title": "Xác suất cơ bản",
+      "learn": "Biến cố, xác suất có điều kiện, độc lập",
+      "practice": "Mô phỏng Monte Carlo ước lượng số pi",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 12,
+      "stepNo": 1,
+      "title": "Định lý Bayes",
+      "learn": "Prior, likelihood, posterior",
+      "practice": "Xây bộ lọc spam Bayes đơn giản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 13,
+      "stepNo": 1,
+      "title": "Phân phối xác suất",
+      "learn": "Bernoulli, Binomial, Gaussian, Poisson",
+      "practice": "Vẽ histogram và so khớp phân phối với dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 14,
+      "stepNo": 1,
+      "title": "Kỳ vọng, phương sai, hiệp phương sai",
+      "learn": "Mean, variance, covariance, correlation",
+      "practice": "Tính ma trận hiệp phương sai trên dataset thật",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 15,
+      "stepNo": 1,
+      "title": "Thống kê suy diễn",
+      "learn": "MLE, khoảng tin cậy, kiểm định giả thuyết",
+      "practice": "Cài MLE cho phân phối Gaussian",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 16,
+      "stepNo": 1,
+      "title": "Tối ưu hóa: Gradient Descent",
+      "learn": "Hàm mất mát, learning rate, hội tụ",
+      "practice": "Cài Gradient Descent từ đầu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 17,
+      "stepNo": 1,
+      "title": "SGD, Momentum, Adam",
+      "learn": "Mini-batch, momentum, adaptive learning rate",
+      "practice": "So sánh các optimizer trên cùng một hàm",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 18,
+      "stepNo": 1,
+      "title": "Tối ưu lồi và ràng buộc",
+      "learn": "Hàm lồi, Lagrange, điều kiện tối ưu",
+      "practice": "Giải bài toán tối ưu có ràng buộc bằng SciPy",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 19,
+      "stepNo": 1,
+      "title": "Toán học rời rạc",
+      "learn": "Logic, tổ hợp, đồ thị, quan hệ",
+      "practice": "Giải 10 bài tổ hợp và đồ thị cơ bản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 20,
+      "stepNo": 1,
+      "title": "Ôn tập và tổng hợp Toán",
+      "learn": "Hệ thống hóa kiến thức tuần trước",
+      "practice": "Cài Linear Regression bằng Gradient Descent từ đầu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 21,
+      "stepNo": 2,
+      "title": "Python: cú pháp cơ bản",
+      "learn": "Biến, kiểu dữ liệu, điều kiện, input/output",
+      "practice": "10 bài tập Python nhập môn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 22,
+      "stepNo": 2,
+      "title": "Python: vòng lặp và cấu trúc dữ liệu",
+      "learn": "List, dict, set, tuple, comprehension",
+      "practice": "Xử lý và thống kê danh sách dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 23,
+      "stepNo": 2,
+      "title": "Python: hàm và module",
+      "learn": "Hàm, tham số, lambda, import, package",
+      "practice": "Tách code thành module tái sử dụng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 24,
+      "stepNo": 2,
+      "title": "Python: file, JSON và xử lý lỗi",
+      "learn": "Đọc/ghi file, JSON, try/except, logging",
+      "practice": "Script đọc JSON và ghi báo cáo",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 25,
+      "stepNo": 2,
+      "title": "OOP: lớp và đối tượng",
+      "learn": "Class, object, thuộc tính, phương thức",
+      "practice": "Mô hình hóa hệ thống quản lý thư viện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 26,
+      "stepNo": 2,
+      "title": "OOP: kế thừa và đa hình",
+      "learn": "Inheritance, polymorphism, abstract, dataclass",
+      "practice": "Refactor bài trước dùng kế thừa",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 27,
+      "stepNo": 2,
+      "title": "SQL: SELECT và WHERE",
+      "learn": "Truy vấn, lọc, sắp xếp, hàm tổng hợp",
+      "practice": "20 truy vấn trên database mẫu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 28,
+      "stepNo": 2,
+      "title": "SQL: JOIN",
+      "learn": "INNER, LEFT, RIGHT, FULL JOIN",
+      "practice": "Truy vấn nhiều bảng trên dataset thương mại điện tử",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 29,
+      "stepNo": 2,
+      "title": "SQL: GROUP BY, subquery, window function",
+      "learn": "GROUP BY, HAVING, CTE, ROW_NUMBER",
+      "practice": "Báo cáo doanh thu theo tháng bằng window function",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 30,
+      "stepNo": 2,
+      "title": "SQL: thiết kế schema và index",
+      "learn": "Chuẩn hóa, khóa chính/ngoại, index, EXPLAIN",
+      "practice": "Thiết kế schema và tối ưu một truy vấn chậm",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 31,
+      "stepNo": 2,
+      "title": "Big-O, array và string",
+      "learn": "Độ phức tạp, two pointers, sliding window",
+      "practice": "Giải 5 bài array/string",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 32,
+      "stepNo": 2,
+      "title": "Stack, queue, linked list",
+      "learn": "Cấu trúc LIFO/FIFO, danh sách liên kết",
+      "practice": "Cài stack và queue từ đầu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 33,
+      "stepNo": 2,
+      "title": "Hash map và set",
+      "learn": "Hashing, va chạm, bài toán đếm",
+      "practice": "Giải 5 bài dùng hash map",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 34,
+      "stepNo": 2,
+      "title": "Sắp xếp và tìm kiếm",
+      "learn": "Quick/merge sort, binary search",
+      "practice": "Cài merge sort và binary search",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 35,
+      "stepNo": 2,
+      "title": "Tree và graph",
+      "learn": "BST, BFS, DFS",
+      "practice": "Duyệt đồ thị và tìm đường đi ngắn nhất",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 36,
+      "stepNo": 2,
+      "title": "Đệ quy và quy hoạch động",
+      "learn": "Recursion, memoization, DP cơ bản",
+      "practice": "Giải Fibonacci, knapsack bằng DP",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 37,
+      "stepNo": 2,
+      "title": "Git cơ bản",
+      "learn": "init, add, commit, log, diff, .gitignore",
+      "practice": "Tạo repo, commit có ý nghĩa",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 38,
+      "stepNo": 2,
+      "title": "GitHub: branch, PR, review",
+      "learn": "Branch, merge, rebase, Pull Request, Issues",
+      "practice": "Tạo PR đầu tiên và tự review",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 39,
+      "stepNo": 2,
+      "title": "Linux và Command Line",
+      "learn": "Điều hướng, quyền file, grep, pipe, ssh, bash script",
+      "practice": "Viết bash script tự động hóa một việc hằng ngày",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 40,
+      "stepNo": 2,
+      "title": "Dự án nhỏ: CLI app",
+      "learn": "Tổng hợp Python, SQL, Git",
+      "practice": "CLI quản lý công việc lưu SQLite, đẩy lên GitHub",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 41,
+      "stepNo": 3,
+      "title": "NumPy: mảng và index",
+      "learn": "ndarray, dtype, slicing, reshape",
+      "practice": "Bài tập thao tác mảng 2D/3D",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 42,
+      "stepNo": 3,
+      "title": "NumPy: broadcasting và vectorization",
+      "learn": "Broadcasting, ufunc, tránh vòng lặp",
+      "practice": "Viết lại vòng lặp thành phép toán vector",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 43,
+      "stepNo": 3,
+      "title": "Pandas: Series và DataFrame",
+      "learn": "Đọc CSV, chọn cột/dòng, loc/iloc",
+      "practice": "Khám phá dataset đầu tiên",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 44,
+      "stepNo": 3,
+      "title": "Pandas: làm sạch dữ liệu",
+      "learn": "Missing values, dtype, string methods",
+      "practice": "Làm sạch dataset bẩn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 45,
+      "stepNo": 3,
+      "title": "Pandas: groupby, merge, pivot",
+      "learn": "Groupby, join, pivot_table",
+      "practice": "Phân tích doanh số theo nhiều chiều",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 46,
+      "stepNo": 3,
+      "title": "Matplotlib",
+      "learn": "Line, bar, scatter, subplot",
+      "practice": "Vẽ dashboard tĩnh 4 biểu đồ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 47,
+      "stepNo": 3,
+      "title": "Seaborn và EDA",
+      "learn": "Heatmap, pairplot, phân phối",
+      "practice": "Viết notebook EDA hoàn chỉnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 48,
+      "stepNo": 3,
+      "title": "Scikit-learn: API và Pipeline",
+      "learn": "fit/predict/transform, Pipeline, ColumnTransformer",
+      "practice": "Pipeline tiền xử lý và huấn luyện đầu tiên",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 49,
+      "stepNo": 3,
+      "title": "Jupyter và môi trường",
+      "learn": "Jupyter, venv/uv, requirements, pyproject",
+      "practice": "Dựng môi trường tái lập được",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 50,
+      "stepNo": 3,
+      "title": "Type hints và pytest",
+      "learn": "Typing, pytest, fixture",
+      "practice": "Viết test cho module xử lý dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 51,
+      "stepNo": 3,
+      "title": "Async Python",
+      "learn": "async/await, asyncio, httpx",
+      "practice": "Gọi song song 20 API",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 52,
+      "stepNo": 3,
+      "title": "FastAPI: Hello API",
+      "learn": "Route, pydantic, Swagger UI",
+      "practice": "API CRUD đơn giản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 53,
+      "stepNo": 3,
+      "title": "Phục vụ model Scikit-learn qua API",
+      "learn": "Lưu model bằng joblib, endpoint /predict",
+      "practice": "API dự đoán giá nhà",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 54,
+      "stepNo": 3,
+      "title": "Mini project: EDA kèm API",
+      "learn": "Tổng hợp tuần",
+      "practice": "Repo hoàn chỉnh gồm notebook và API",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 55,
+      "stepNo": 4,
+      "title": "Thu thập dữ liệu qua API",
+      "learn": "REST API, phân trang, rate limit",
+      "practice": "Script thu thập dữ liệu từ API công khai",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 56,
+      "stepNo": 4,
+      "title": "Thu thập từ web, file và database",
+      "learn": "Scraping có đạo đức, CSV/Parquet, kết nối DB",
+      "practice": "Scrape một trang tĩnh, lưu Parquet",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 57,
+      "stepNo": 4,
+      "title": "Làm sạch: dữ liệu thiếu",
+      "learn": "Chiến lược xử lý missing, imputation",
+      "practice": "So sánh 3 cách impute",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 58,
+      "stepNo": 4,
+      "title": "Làm sạch: ngoại lai và trùng lặp",
+      "learn": "IQR, z-score, dedup",
+      "practice": "Phát hiện và xử lý outlier",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 59,
+      "stepNo": 4,
+      "title": "Chuẩn hóa kiểu dữ liệu và văn bản",
+      "learn": "Unicode, chuẩn hóa tiếng Việt, regex",
+      "practice": "Làm sạch văn bản tiếng Việt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 60,
+      "stepNo": 4,
+      "title": "Tiền xử lý văn bản và ảnh",
+      "learn": "Chuẩn hóa, resize, augmentation cơ bản",
+      "practice": "Pipeline tiền xử lý ảnh và văn bản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 61,
+      "stepNo": 4,
+      "title": "ETL và ELT",
+      "learn": "Khác biệt, khi nào dùng, batch vs streaming",
+      "practice": "Vẽ sơ đồ pipeline cho một case thực tế",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 62,
+      "stepNo": 4,
+      "title": "Xây pipeline ETL bằng Python",
+      "learn": "Extract, Transform, Load, idempotent",
+      "practice": "Pipeline từ API vào SQLite/Postgres",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 63,
+      "stepNo": 4,
+      "title": "Orchestration cơ bản",
+      "learn": "Airflow/Prefect, DAG, retry, schedule",
+      "practice": "Lên lịch pipeline chạy hằng ngày",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 64,
+      "stepNo": 4,
+      "title": "Data Warehouse",
+      "learn": "Star schema, fact/dimension, OLAP",
+      "practice": "Thiết kế star schema cho dữ liệu bán hàng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 65,
+      "stepNo": 4,
+      "title": "DuckDB và warehouse đám mây",
+      "learn": "DuckDB, BigQuery/Snowflake khái quát",
+      "practice": "Truy vấn Parquet 1GB bằng DuckDB",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 66,
+      "stepNo": 4,
+      "title": "Feature Engineering: số và phân loại",
+      "learn": "Scaling, encoding, binning, interaction",
+      "practice": "Tạo 15 feature cho dataset",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 67,
+      "stepNo": 4,
+      "title": "Feature selection và Feature Store",
+      "learn": "Importance, correlation, Feast khái quát",
+      "practice": "Chọn feature bằng cross-validation",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 68,
+      "stepNo": 4,
+      "title": "Mini project: data pipeline",
+      "learn": "Tổng hợp tuần",
+      "practice": "Pipeline từ nguồn thô đến bảng feature sạch",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 69,
+      "stepNo": 5,
+      "title": "Tổng quan ML và quy trình",
+      "learn": "Các loại ML, vòng đời dự án",
+      "practice": "Vẽ quy trình cho một bài toán thực tế",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 70,
+      "stepNo": 5,
+      "title": "Train/validation/test và overfitting",
+      "learn": "Chia dữ liệu, bias-variance, leakage",
+      "practice": "Minh họa overfitting trên đa thức",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 71,
+      "stepNo": 5,
+      "title": "Linear Regression",
+      "learn": "Hồi quy tuyến tính, normal equation",
+      "practice": "Dự đoán giá nhà bằng sklearn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 72,
+      "stepNo": 5,
+      "title": "Regularization",
+      "learn": "Ridge, Lasso, ElasticNet",
+      "practice": "So sánh các mô hình regularized",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 73,
+      "stepNo": 5,
+      "title": "Logistic Regression",
+      "learn": "Sigmoid, cross-entropy, ngưỡng",
+      "practice": "Phân loại khách hàng rời bỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 74,
+      "stepNo": 5,
+      "title": "k-Nearest Neighbors",
+      "learn": "Khoảng cách, chọn k, curse of dimensionality",
+      "practice": "kNN trên dataset ảnh nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 75,
+      "stepNo": 5,
+      "title": "Naive Bayes",
+      "learn": "Giả định độc lập, text classification",
+      "practice": "Phân loại spam bằng Naive Bayes",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 76,
+      "stepNo": 5,
+      "title": "Decision Tree",
+      "learn": "Entropy, Gini, cắt tỉa",
+      "practice": "Trực quan hóa cây quyết định",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 77,
+      "stepNo": 5,
+      "title": "Random Forest",
+      "learn": "Bagging, feature importance",
+      "practice": "So sánh Random Forest với cây đơn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 78,
+      "stepNo": 5,
+      "title": "Gradient Boosting và XGBoost",
+      "learn": "Boosting, XGBoost/LightGBM",
+      "practice": "Huấn luyện XGBoost trên dữ liệu bảng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 79,
+      "stepNo": 5,
+      "title": "SVM",
+      "learn": "Margin, kernel trick",
+      "practice": "SVM với các kernel khác nhau",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 80,
+      "stepNo": 5,
+      "title": "Đánh giá phân loại",
+      "learn": "Accuracy, precision, recall, F1, ROC-AUC, PR",
+      "practice": "Báo cáo đánh giá đầy đủ cho một classifier",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 81,
+      "stepNo": 5,
+      "title": "Đánh giá hồi quy",
+      "learn": "MAE, MSE, RMSE, R2, residual",
+      "practice": "Phân tích sai số mô hình hồi quy",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 82,
+      "stepNo": 5,
+      "title": "Cross-validation",
+      "learn": "k-fold, stratified, time series split",
+      "practice": "CV đúng cách, tránh leakage",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 83,
+      "stepNo": 5,
+      "title": "Hyperparameter Tuning: Grid và Random",
+      "learn": "GridSearchCV, RandomizedSearchCV",
+      "practice": "Tinh chỉnh Random Forest",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 84,
+      "stepNo": 5,
+      "title": "Hyperparameter Tuning: Optuna",
+      "learn": "Bayesian optimization, pruning",
+      "practice": "Tối ưu XGBoost bằng Optuna",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 85,
+      "stepNo": 5,
+      "title": "Dữ liệu mất cân bằng",
+      "learn": "Resampling, class weight, SMOTE",
+      "practice": "Xử lý dataset gian lận",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 86,
+      "stepNo": 5,
+      "title": "K-Means",
+      "learn": "Centroid, elbow, silhouette",
+      "practice": "Phân cụm khách hàng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 87,
+      "stepNo": 5,
+      "title": "Hierarchical và DBSCAN",
+      "learn": "Dendrogram, density-based",
+      "practice": "So sánh 3 thuật toán phân cụm",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 88,
+      "stepNo": 5,
+      "title": "Giảm chiều: PCA, t-SNE, UMAP",
+      "learn": "Variance giải thích, trực quan hóa",
+      "practice": "Vẽ embedding 2D của dataset chữ số",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 89,
+      "stepNo": 5,
+      "title": "Phát hiện bất thường",
+      "learn": "Isolation Forest, One-Class SVM",
+      "practice": "Phát hiện giao dịch bất thường",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 90,
+      "stepNo": 5,
+      "title": "Reinforcement Learning: nền tảng",
+      "learn": "MDP, reward, policy, Q-learning",
+      "practice": "Q-learning trên môi trường GridWorld",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 91,
+      "stepNo": 5,
+      "title": "Reinforcement Learning: DQN và Policy Gradient",
+      "learn": "DQN, REINFORCE, khái quát PPO",
+      "practice": "Huấn luyện agent CartPole bằng Gymnasium",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 92,
+      "stepNo": 5,
+      "title": "Mini project: Kaggle",
+      "learn": "Quy trình ML hoàn chỉnh",
+      "practice": "Nộp bài một cuộc thi Kaggle hoặc dataset tương đương",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 93,
+      "stepNo": 6,
+      "title": "Perceptron và neuron",
+      "learn": "Trọng số, bias, hàm kích hoạt",
+      "practice": "Cài perceptron bằng NumPy",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 94,
+      "stepNo": 6,
+      "title": "Multi-Layer Perceptron",
+      "learn": "Forward pass, các lớp ẩn",
+      "practice": "Cài MLP từ đầu giải bài XOR",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 95,
+      "stepNo": 6,
+      "title": "Backpropagation",
+      "learn": "Gradient qua các lớp, chain rule",
+      "practice": "Cài backprop thủ công cho MLP",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 96,
+      "stepNo": 6,
+      "title": "Hàm kích hoạt và hàm mất mát",
+      "learn": "ReLU, GELU, softmax, CE, MSE",
+      "practice": "So sánh kích hoạt trên cùng mạng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 97,
+      "stepNo": 6,
+      "title": "PyTorch: tensor và autograd",
+      "learn": "Tensor, autograd, device",
+      "practice": "Tính gradient bằng autograd",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 98,
+      "stepNo": 6,
+      "title": "PyTorch: vòng lặp huấn luyện",
+      "learn": "nn.Module, optimizer, loss, loop",
+      "practice": "Huấn luyện MLP trên MNIST",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 99,
+      "stepNo": 6,
+      "title": "Dataset và DataLoader",
+      "learn": "Dataset tùy biến, batch, shuffle",
+      "practice": "Viết Dataset cho dữ liệu riêng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 100,
+      "stepNo": 6,
+      "title": "Regularization trong DL",
+      "learn": "Dropout, BatchNorm, weight decay, early stopping",
+      "practice": "Giảm overfitting cho mạng MNIST",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 101,
+      "stepNo": 6,
+      "title": "Optimizer và LR schedule",
+      "learn": "Adam, AdamW, warmup, cosine",
+      "practice": "So sánh các scheduler",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 102,
+      "stepNo": 6,
+      "title": "CNN: tích chập",
+      "learn": "Convolution, pooling, stride, padding",
+      "practice": "Tự cài convolution 2D và CNN nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 103,
+      "stepNo": 6,
+      "title": "Kiến trúc CNN: ResNet",
+      "learn": "Skip connection, VGG, ResNet",
+      "practice": "Huấn luyện ResNet nhỏ trên CIFAR-10",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 104,
+      "stepNo": 6,
+      "title": "Transfer Learning",
+      "learn": "Fine-tune model đã huấn luyện trước",
+      "practice": "Phân loại ảnh riêng bằng pretrained model",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 105,
+      "stepNo": 6,
+      "title": "Dự án: phân loại ảnh",
+      "learn": "Tổng hợp CNN",
+      "practice": "Phân loại ảnh có demo Gradio",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 106,
+      "stepNo": 6,
+      "title": "RNN",
+      "learn": "Chuỗi, hidden state, vanishing gradient",
+      "practice": "RNN sinh ký tự",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 107,
+      "stepNo": 6,
+      "title": "LSTM và GRU",
+      "learn": "Cổng quên/nhập/xuất",
+      "practice": "LSTM dự đoán chuỗi thời gian",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 108,
+      "stepNo": 6,
+      "title": "Seq2Seq",
+      "learn": "Encoder-decoder, teacher forcing",
+      "practice": "Dịch máy mini",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 109,
+      "stepNo": 6,
+      "title": "Attention",
+      "learn": "Query, key, value, scaled dot-product",
+      "practice": "Cài attention bằng PyTorch",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 110,
+      "stepNo": 6,
+      "title": "Transformer Encoder",
+      "learn": "Multi-head attention, positional encoding, LayerNorm",
+      "practice": "Cài một khối encoder",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 111,
+      "stepNo": 6,
+      "title": "Transformer Decoder",
+      "learn": "Masked attention, causal LM",
+      "practice": "Cài khối decoder và mask",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 112,
+      "stepNo": 6,
+      "title": "Transformer từ đầu (nanoGPT) 1",
+      "learn": "Tokenizer ký tự, mô hình GPT nhỏ",
+      "practice": "Dựng mô hình GPT nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 113,
+      "stepNo": 6,
+      "title": "Transformer từ đầu (nanoGPT) 2",
+      "learn": "Huấn luyện, sampling, đánh giá",
+      "practice": "Huấn luyện GPT sinh văn bản trên dữ liệu nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 114,
+      "stepNo": 6,
+      "title": "TensorFlow và Keras",
+      "learn": "Keras API, so sánh PyTorch",
+      "practice": "Viết lại bài MNIST bằng Keras",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 115,
+      "stepNo": 6,
+      "title": "Tính toán bằng GPU",
+      "learn": "CUDA, bộ nhớ GPU, mixed precision",
+      "practice": "So sánh tốc độ CPU và GPU, bật AMP",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 116,
+      "stepNo": 6,
+      "title": "Mini project Deep Learning",
+      "learn": "Tổng hợp",
+      "practice": "Chọn 1 trong: phân loại ảnh, chuỗi thời gian, GPT mini",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 117,
+      "stepNo": 7,
+      "title": "Tổng quan NLP và tiền xử lý",
+      "learn": "Pipeline NLP, chuẩn hóa văn bản",
+      "practice": "Tiền xử lý một corpus",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 118,
+      "stepNo": 7,
+      "title": "Tokenization",
+      "learn": "Word/subword, BPE, WordPiece",
+      "practice": "Huấn luyện tokenizer BPE nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 119,
+      "stepNo": 7,
+      "title": "BoW và TF-IDF",
+      "learn": "Biểu diễn thưa, TF-IDF",
+      "practice": "Tìm kiếm văn bản bằng TF-IDF",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 120,
+      "stepNo": 7,
+      "title": "Word2Vec",
+      "learn": "Skip-gram, CBOW, negative sampling",
+      "practice": "Huấn luyện Word2Vec, tìm từ gần nghĩa",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 121,
+      "stepNo": 7,
+      "title": "GloVe và FastText",
+      "learn": "Embedding tĩnh, subword",
+      "practice": "So sánh các embedding tĩnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 122,
+      "stepNo": 7,
+      "title": "Embedding theo ngữ cảnh và BERT",
+      "learn": "Masked LM, contextual embedding",
+      "practice": "Trích xuất embedding từ BERT",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 123,
+      "stepNo": 7,
+      "title": "Attention trong NLP",
+      "learn": "Self-attention, cross-attention, trực quan hóa",
+      "practice": "Vẽ attention map",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 124,
+      "stepNo": 7,
+      "title": "Transformer và Hugging Face pipeline",
+      "learn": "Pipeline API, tokenizer, model hub",
+      "practice": "Chạy 5 pipeline sẵn có",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 125,
+      "stepNo": 7,
+      "title": "Phân loại văn bản",
+      "learn": "Fine-tune BERT, Trainer API",
+      "practice": "Phân loại cảm xúc",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 126,
+      "stepNo": 7,
+      "title": "Nhận dạng thực thể (NER)",
+      "learn": "Token classification, BIO tagging",
+      "practice": "Fine-tune NER cho tiếng Việt hoặc tiếng Anh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 127,
+      "stepNo": 7,
+      "title": "Sentence Embeddings",
+      "learn": "Sentence-BERT, pooling, contrastive",
+      "practice": "So sánh các model embedding",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 128,
+      "stepNo": 7,
+      "title": "Semantic Search",
+      "learn": "Cosine similarity, ANN, bi-encoder",
+      "practice": "Công cụ tìm kiếm ngữ nghĩa nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 129,
+      "stepNo": 7,
+      "title": "Đánh giá NLP",
+      "learn": "F1, BLEU, ROUGE, MRR, nDCG",
+      "practice": "Bộ đánh giá cho search và phân loại",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 130,
+      "stepNo": 7,
+      "title": "NLP tiếng Việt",
+      "learn": "PhoBERT, underthesea, tách từ",
+      "practice": "Pipeline tiếng Việt hoàn chỉnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 131,
+      "stepNo": 7,
+      "title": "Dự án: tìm kiếm ngữ nghĩa",
+      "learn": "Tổng hợp",
+      "practice": "Tìm kiếm ngữ nghĩa trên tập tài liệu tiếng Việt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 132,
+      "stepNo": 7,
+      "title": "Ôn tập NLP",
+      "learn": "Hệ thống hóa",
+      "practice": "Bài kiểm tra cuối chương",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 133,
+      "stepNo": 8,
+      "title": "Tổng quan LLM",
+      "learn": "Lịch sử, khả năng, giới hạn",
+      "practice": "Thử nghiệm nhiều model, ghi lại điểm mạnh yếu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 134,
+      "stepNo": 8,
+      "title": "Kiến trúc GPT",
+      "learn": "Decoder-only, KV cache, next-token",
+      "practice": "Đọc code GPT và vẽ sơ đồ luồng dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 135,
+      "stepNo": 8,
+      "title": "Pretraining và Scaling Laws",
+      "learn": "Dữ liệu, tính toán, post-training, RLHF",
+      "practice": "Tóm tắt quy trình huấn luyện một LLM",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 136,
+      "stepNo": 8,
+      "title": "LLM mã nguồn mở",
+      "learn": "Llama, Qwen, Mistral, giấy phép",
+      "practice": "Bảng so sánh 3 model mở",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 137,
+      "stepNo": 8,
+      "title": "Context Window và Token",
+      "learn": "Giới hạn ngữ cảnh, lost-in-the-middle",
+      "practice": "Đo ảnh hưởng độ dài ngữ cảnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 138,
+      "stepNo": 8,
+      "title": "Tokenizer và chi phí",
+      "learn": "Đếm token, giá API, tối ưu chi phí",
+      "practice": "Tính chi phí cho một ứng dụng giả định",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 139,
+      "stepNo": 8,
+      "title": "Gọi LLM qua API",
+      "learn": "SDK, messages, streaming, retry",
+      "practice": "Script chat CLI có streaming",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 140,
+      "stepNo": 8,
+      "title": "Prompt Engineering cơ bản",
+      "learn": "Rõ ràng, ví dụ, vai trò, định dạng",
+      "practice": "Viết lại 5 prompt kém thành tốt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 141,
+      "stepNo": 8,
+      "title": "Few-shot và Chain-of-Thought",
+      "learn": "Ví dụ mẫu, suy luận từng bước",
+      "practice": "Đo hiệu quả few-shot trên bài toán phân loại",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 142,
+      "stepNo": 8,
+      "title": "Structured Output",
+      "learn": "JSON schema, pydantic, validation",
+      "practice": "Trích xuất thông tin hóa đơn thành JSON",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 143,
+      "stepNo": 8,
+      "title": "System prompt và template",
+      "learn": "Prompt template, biến, version",
+      "practice": "Thư viện prompt có version",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 144,
+      "stepNo": 8,
+      "title": "Tham số sinh",
+      "learn": "Temperature, top-p, top-k, max tokens",
+      "practice": "Thí nghiệm ảnh hưởng của temperature",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 145,
+      "stepNo": 8,
+      "title": "Hallucination và đánh giá",
+      "learn": "Nguyên nhân, giảm thiểu, golden set",
+      "practice": "Xây bộ đánh giá 30 câu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 146,
+      "stepNo": 8,
+      "title": "Fine-tuning: tổng quan",
+      "learn": "Khi nào fine-tune, RAG vs fine-tune",
+      "practice": "Quyết định bằng cây lựa chọn cho 3 case",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 147,
+      "stepNo": 8,
+      "title": "Fine-tuning: chuẩn bị dữ liệu",
+      "learn": "Định dạng instruction, chất lượng dữ liệu",
+      "practice": "Tạo dataset 200 mẫu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 148,
+      "stepNo": 8,
+      "title": "LoRA và QLoRA",
+      "learn": "Adapter, rank, PEFT",
+      "practice": "Cấu hình LoRA trên model nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 149,
+      "stepNo": 8,
+      "title": "Thực hành fine-tuning",
+      "learn": "SFT, theo dõi loss, đánh giá",
+      "practice": "Fine-tune model nhỏ trên Colab/GPU",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 150,
+      "stepNo": 8,
+      "title": "Quantization",
+      "learn": "INT8/INT4, GGUF, GPTQ, AWQ",
+      "practice": "So sánh chất lượng và tốc độ giữa các bản lượng tử hóa",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 151,
+      "stepNo": 8,
+      "title": "Chạy LLM cục bộ",
+      "learn": "Ollama, llama.cpp",
+      "practice": "Chạy model cục bộ và gọi qua API",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 152,
+      "stepNo": 8,
+      "title": "Mini project LLM",
+      "learn": "Tổng hợp",
+      "practice": "Công cụ trích xuất thông tin có đánh giá",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 153,
+      "stepNo": 9,
+      "title": "Tổng quan Generative AI",
+      "learn": "Phân loại mô hình tạo sinh, ứng dụng",
+      "practice": "Bản đồ ứng dụng GenAI cho một ngành",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 154,
+      "stepNo": 9,
+      "title": "Ứng dụng tạo văn bản",
+      "learn": "Tóm tắt, viết lại, dịch, sinh nội dung",
+      "practice": "Công cụ tóm tắt tài liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 155,
+      "stepNo": 9,
+      "title": "VAE và GAN",
+      "learn": "Latent space, generator, discriminator",
+      "practice": "Huấn luyện GAN/VAE mini trên MNIST",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 156,
+      "stepNo": 9,
+      "title": "Diffusion Models: lý thuyết",
+      "learn": "Forward/reverse process, noise schedule",
+      "practice": "Mô phỏng quá trình thêm và khử nhiễu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 157,
+      "stepNo": 9,
+      "title": "Stable Diffusion với diffusers",
+      "learn": "Pipeline, scheduler, guidance",
+      "practice": "Sinh ảnh với nhiều prompt và tham số",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 158,
+      "stepNo": 9,
+      "title": "ControlNet và LoRA cho ảnh",
+      "learn": "Điều khiển cấu trúc, style adapter",
+      "practice": "Sinh ảnh có điều kiện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 159,
+      "stepNo": 9,
+      "title": "Âm thanh: STT và TTS",
+      "learn": "Whisper, TTS, voice pipeline",
+      "practice": "Phiên âm và đọc lại một đoạn thoại",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 160,
+      "stepNo": 9,
+      "title": "Tạo video",
+      "learn": "Mô hình video, hạn chế, chi phí",
+      "practice": "Khảo sát và thử một công cụ tạo video",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 161,
+      "stepNo": 9,
+      "title": "Multimodal AI",
+      "learn": "Kết hợp văn bản, ảnh, âm thanh",
+      "practice": "Thiết kế luồng xử lý đa phương thức",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 162,
+      "stepNo": 9,
+      "title": "Vision-Language Models",
+      "learn": "Mô hình nhìn-ngôn ngữ, VQA, OCR",
+      "practice": "Hỏi đáp trên ảnh tài liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 163,
+      "stepNo": 9,
+      "title": "Ứng dụng multimodal",
+      "learn": "Ghép OCR, VLM, LLM",
+      "practice": "Ứng dụng đọc hóa đơn từ ảnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 164,
+      "stepNo": 9,
+      "title": "Mini project GenAI",
+      "learn": "Tổng hợp",
+      "practice": "Demo GenAI đa phương thức bằng Gradio",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 165,
+      "stepNo": 10,
+      "title": "Tổng quan RAG",
+      "learn": "Vì sao RAG, kiến trúc, các điểm lỗi",
+      "practice": "Vẽ kiến trúc RAG cho một case doanh nghiệp",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 166,
+      "stepNo": 10,
+      "title": "Nạp tài liệu",
+      "learn": "Loader cho PDF, DOCX, HTML, Markdown",
+      "practice": "Nạp 50 tài liệu hỗn hợp",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 167,
+      "stepNo": 10,
+      "title": "OCR và bảng biểu",
+      "learn": "OCR, trích bảng, layout parsing",
+      "practice": "Trích bảng từ PDF scan",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 168,
+      "stepNo": 10,
+      "title": "Làm sạch và metadata",
+      "learn": "Loại boilerplate, gắn metadata, ID ổn định",
+      "practice": "Chuẩn hóa corpus kèm metadata",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 169,
+      "stepNo": 10,
+      "title": "Chunking cố định",
+      "learn": "Chunk size, overlap",
+      "practice": "Thử nghiệm 3 kích thước chunk",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 170,
+      "stepNo": 10,
+      "title": "Chunking đệ quy và ngữ nghĩa",
+      "learn": "Theo heading, ngữ nghĩa, cấu trúc",
+      "practice": "So sánh chất lượng truy hồi giữa các chiến lược chunk",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 171,
+      "stepNo": 10,
+      "title": "Chọn model embedding",
+      "learn": "Đa ngữ, kích thước, chi phí, MTEB",
+      "practice": "Benchmark 3 model trên dữ liệu của bạn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 172,
+      "stepNo": 10,
+      "title": "Vector store cơ bản",
+      "learn": "Index, upsert, similarity search",
+      "practice": "Lập chỉ mục corpus vào Chroma/Qdrant",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 173,
+      "stepNo": 10,
+      "title": "RAG pipeline cơ bản",
+      "learn": "Retrieve, augment, generate",
+      "practice": "RAG end-to-end phiên bản đầu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 174,
+      "stepNo": 10,
+      "title": "Prompt cho RAG và trích dẫn",
+      "learn": "Grounding, từ chối khi thiếu căn cứ, citation",
+      "practice": "Trả lời kèm nguồn trích dẫn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 175,
+      "stepNo": 10,
+      "title": "Chiến lược truy hồi",
+      "learn": "Top-k, MMR, ngưỡng điểm",
+      "practice": "Tinh chỉnh k và ngưỡng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 176,
+      "stepNo": 10,
+      "title": "Query rewriting và HyDE",
+      "learn": "Viết lại câu hỏi, tài liệu giả định",
+      "practice": "Cải thiện truy hồi cho câu hỏi mơ hồ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 177,
+      "stepNo": 10,
+      "title": "Hybrid Search",
+      "learn": "BM25 kết hợp vector, RRF",
+      "practice": "Triển khai hybrid và so sánh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 178,
+      "stepNo": 10,
+      "title": "Reranking",
+      "learn": "Cross-encoder, reranker",
+      "practice": "Thêm reranker, đo mức cải thiện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 179,
+      "stepNo": 10,
+      "title": "Multi-query và parent-document",
+      "learn": "Truy hồi mở rộng, ngữ cảnh cha",
+      "practice": "Triển khai parent-document retriever",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 180,
+      "stepNo": 10,
+      "title": "Graph RAG (giới thiệu)",
+      "learn": "Knowledge graph, khi nào dùng",
+      "practice": "Thử đồ thị tri thức nhỏ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 181,
+      "stepNo": 10,
+      "title": "Đánh giá RAG",
+      "learn": "Context precision/recall, faithfulness, RAGAS",
+      "practice": "Bộ đánh giá 50 câu hỏi",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 182,
+      "stepNo": 10,
+      "title": "Phân tích lỗi và tối ưu",
+      "learn": "Phân loại lỗi truy hồi và sinh",
+      "practice": "Báo cáo lỗi và vá 3 điểm yếu hàng đầu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 183,
+      "stepNo": 10,
+      "title": "Cache và độ trễ",
+      "learn": "Semantic cache, batching, streaming",
+      "practice": "Giảm độ trễ trung bình",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 184,
+      "stepNo": 10,
+      "title": "Mini project RAG",
+      "learn": "Tổng hợp",
+      "practice": "RAG hỏi đáp trên tài liệu riêng có đánh giá",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 185,
+      "stepNo": 11,
+      "title": "Tổng quan AI Agent",
+      "learn": "Agent vs workflow, mức tự chủ",
+      "practice": "Phân loại 5 ứng dụng thành workflow hoặc agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 186,
+      "stepNo": 11,
+      "title": "Kiến trúc vòng lặp agent",
+      "learn": "Observe, think, act, vòng lặp, điều kiện dừng",
+      "practice": "Viết vòng lặp agent từ đầu không framework",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 187,
+      "stepNo": 11,
+      "title": "Function Calling",
+      "learn": "Khai báo tool, tham số, thực thi",
+      "practice": "Agent gọi 3 tool (thời tiết, tính toán, tìm kiếm)",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 188,
+      "stepNo": 11,
+      "title": "Thiết kế tool",
+      "learn": "Schema rõ ràng, mô tả, lỗi trả về",
+      "practice": "Refactor tool để model dùng đúng hơn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 189,
+      "stepNo": 11,
+      "title": "ReAct",
+      "learn": "Reason + Act, scratchpad",
+      "practice": "Cài agent ReAct",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 190,
+      "stepNo": 11,
+      "title": "Planning",
+      "learn": "Plan-and-execute, phân rã tác vụ",
+      "practice": "Agent lập kế hoạch nhiều bước",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 191,
+      "stepNo": 11,
+      "title": "Reasoning và Reflection",
+      "learn": "CoT, self-critique, reflection",
+      "practice": "Thêm bước tự kiểm tra cho agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 192,
+      "stepNo": 11,
+      "title": "Memory ngắn hạn",
+      "learn": "Quản lý ngữ cảnh, tóm tắt, cắt tỉa",
+      "practice": "Cửa sổ hội thoại có tóm tắt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 193,
+      "stepNo": 11,
+      "title": "Memory dài hạn",
+      "learn": "Lưu và truy hồi bằng vector, entity memory",
+      "practice": "Agent nhớ sở thích người dùng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 194,
+      "stepNo": 11,
+      "title": "MCP: tổng quan",
+      "learn": "Giao thức, host/client/server, resources/tools",
+      "practice": "Dùng thử một MCP server có sẵn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 195,
+      "stepNo": 11,
+      "title": "Xây MCP server",
+      "learn": "Định nghĩa tool, resource, prompt",
+      "practice": "MCP server cho một API nội bộ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 196,
+      "stepNo": 11,
+      "title": "Xây MCP client",
+      "learn": "Kết nối, liệt kê và gọi tool",
+      "practice": "Agent dùng tool qua MCP",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 197,
+      "stepNo": 11,
+      "title": "Multi-Agent: các mẫu",
+      "learn": "Supervisor, swarm, pipeline",
+      "practice": "Thiết kế hệ thống 3 agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 198,
+      "stepNo": 11,
+      "title": "Supervisor và handoff",
+      "learn": "Điều phối, chuyển giao tác vụ",
+      "practice": "Triển khai supervisor",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 199,
+      "stepNo": 11,
+      "title": "Agent Orchestration",
+      "learn": "Workflow, trạng thái, song song",
+      "practice": "Điều phối workflow nhiều nhánh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 200,
+      "stepNo": 11,
+      "title": "Xử lý lỗi và guardrail",
+      "learn": "Retry, timeout, giới hạn bước, xác nhận hành động",
+      "practice": "Thêm kiểm soát an toàn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 201,
+      "stepNo": 11,
+      "title": "Human-in-the-loop",
+      "learn": "Điểm phê duyệt, ngắt và tiếp tục",
+      "practice": "Agent xin xác nhận trước hành động quan trọng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 202,
+      "stepNo": 11,
+      "title": "Đánh giá agent",
+      "learn": "Task success, trajectory, chi phí",
+      "practice": "Bộ test cho agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 203,
+      "stepNo": 11,
+      "title": "Chi phí và quan sát",
+      "learn": "Tracing, token, độ trễ",
+      "practice": "Gắn tracing vào agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 204,
+      "stepNo": 11,
+      "title": "Mini project Agent",
+      "learn": "Tổng hợp",
+      "practice": "Agent đa tool kèm đánh giá và tracing",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 205,
+      "stepNo": 12,
+      "title": "Hugging Face Hub",
+      "learn": "Model, dataset, Spaces, model card",
+      "practice": "Tìm và so sánh model cho một tác vụ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 206,
+      "stepNo": 12,
+      "title": "Thư viện Transformers",
+      "learn": "AutoModel, AutoTokenizer, generate",
+      "practice": "Chạy inference với model mở",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 207,
+      "stepNo": 12,
+      "title": "Datasets và Tokenizers",
+      "learn": "Tải, map, lọc dữ liệu",
+      "practice": "Chuẩn bị dataset huấn luyện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 208,
+      "stepNo": 12,
+      "title": "PEFT và TRL",
+      "learn": "LoRA qua PEFT, SFTTrainer",
+      "practice": "Fine-tune nhỏ bằng TRL",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 209,
+      "stepNo": 12,
+      "title": "LangChain cơ bản",
+      "learn": "Model, prompt, output parser",
+      "practice": "Chuỗi xử lý đầu tiên",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 210,
+      "stepNo": 12,
+      "title": "LangChain: LCEL",
+      "learn": "Runnable, chaining, song song",
+      "practice": "Pipeline LCEL có streaming",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 211,
+      "stepNo": 12,
+      "title": "LangChain cho RAG",
+      "learn": "Retriever, vector store, chain",
+      "practice": "Dựng lại RAG bằng LangChain",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 212,
+      "stepNo": 12,
+      "title": "LangGraph: trạng thái và đồ thị",
+      "learn": "State, node, edge, điều kiện",
+      "practice": "Đồ thị xử lý có nhánh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 213,
+      "stepNo": 12,
+      "title": "LangGraph: xây agent",
+      "learn": "Tool node, vòng lặp, ReAct",
+      "practice": "Agent bằng LangGraph",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 214,
+      "stepNo": 12,
+      "title": "LangGraph: persistence và HITL",
+      "learn": "Checkpoint, interrupt, memory",
+      "practice": "Agent tiếp tục sau khi ngắt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 215,
+      "stepNo": 12,
+      "title": "LlamaIndex",
+      "learn": "Index, query engine, node",
+      "practice": "RAG bằng LlamaIndex, so sánh với LangChain",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 216,
+      "stepNo": 12,
+      "title": "vLLM",
+      "learn": "Continuous batching, PagedAttention, OpenAI-compatible server",
+      "practice": "Chạy server vLLM và đo thông lượng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 217,
+      "stepNo": 12,
+      "title": "Ollama qua API",
+      "learn": "Modelfile, API cục bộ",
+      "practice": "Tích hợp Ollama vào ứng dụng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 218,
+      "stepNo": 12,
+      "title": "Chọn framework",
+      "learn": "Khi nào dùng framework, khi nào tự viết",
+      "practice": "Bảng quyết định và mini project",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 219,
+      "stepNo": 13,
+      "title": "Khái niệm vector database",
+      "learn": "ANN, HNSW, IVF, khoảng cách",
+      "practice": "Cài tìm kiếm brute-force và so với ANN",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 220,
+      "stepNo": 13,
+      "title": "Chroma",
+      "learn": "Collection, metadata, persistence",
+      "practice": "Lập chỉ mục và truy vấn bằng Chroma",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 221,
+      "stepNo": 13,
+      "title": "PostgreSQL + pgvector",
+      "learn": "Cài extension, index HNSW/IVFFlat",
+      "practice": "Kết hợp truy vấn SQL và vector",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 222,
+      "stepNo": 13,
+      "title": "Qdrant",
+      "learn": "Collection, payload, filter",
+      "practice": "Lập chỉ mục và lọc payload bằng Qdrant",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 223,
+      "stepNo": 13,
+      "title": "Pinecone",
+      "learn": "Serverless index, namespace",
+      "practice": "Dùng Pinecone ở mức cơ bản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 224,
+      "stepNo": 13,
+      "title": "Weaviate",
+      "learn": "Schema, hybrid search tích hợp",
+      "practice": "Hybrid search bằng Weaviate",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 225,
+      "stepNo": 13,
+      "title": "Milvus",
+      "learn": "Kiến trúc phân tán, partition",
+      "practice": "Chạy Milvus bằng Docker",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 226,
+      "stepNo": 13,
+      "title": "So sánh và benchmark",
+      "learn": "Độ trễ, recall, chi phí, vận hành",
+      "practice": "Benchmark 3 hệ trên cùng dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 227,
+      "stepNo": 13,
+      "title": "Metadata filter và multi-tenant",
+      "learn": "Lọc, phân quyền, tách tenant",
+      "practice": "Thiết kế lược đồ đa người dùng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 228,
+      "stepNo": 13,
+      "title": "Project: chọn và di chuyển",
+      "learn": "Tiêu chí chọn, migration",
+      "practice": "Viết tài liệu quyết định kiến trúc và di chuyển dữ liệu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 229,
+      "stepNo": 14,
+      "title": "Thiết kế REST API",
+      "learn": "Resource, HTTP verbs, status code, versioning",
+      "practice": "Thiết kế OpenAPI cho ứng dụng chat",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 230,
+      "stepNo": 14,
+      "title": "FastAPI: routing và pydantic",
+      "learn": "Router, dependency, validation",
+      "practice": "Dựng khung dự án FastAPI chuẩn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 231,
+      "stepNo": 14,
+      "title": "Flask và so sánh",
+      "learn": "Flask cơ bản, khác biệt",
+      "practice": "Viết lại một endpoint bằng Flask",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 232,
+      "stepNo": 14,
+      "title": "Cơ sở dữ liệu với SQLAlchemy",
+      "learn": "ORM, migration Alembic",
+      "practice": "Lưu người dùng và hội thoại",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 233,
+      "stepNo": 14,
+      "title": "Xác thực JWT",
+      "learn": "Đăng ký, đăng nhập, access/refresh token",
+      "practice": "Auth hoàn chỉnh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 234,
+      "stepNo": 14,
+      "title": "OAuth và RBAC",
+      "learn": "Đăng nhập Google, phân quyền vai trò",
+      "practice": "Thêm vai trò admin/user",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 235,
+      "stepNo": 14,
+      "title": "Async và đồng thời",
+      "learn": "async I/O, connection pool",
+      "practice": "Gọi LLM song song an toàn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 236,
+      "stepNo": 14,
+      "title": "Background Tasks",
+      "learn": "Celery/ARQ, hàng đợi, Redis",
+      "practice": "Xử lý tài liệu ở nền",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 237,
+      "stepNo": 14,
+      "title": "WebSockets",
+      "learn": "Kết nối hai chiều, quản lý kết nối",
+      "practice": "Chat realtime qua WebSocket",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 238,
+      "stepNo": 14,
+      "title": "Streaming Responses",
+      "learn": "SSE, StreamingResponse, token streaming",
+      "practice": "Stream câu trả lời LLM ra giao diện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 239,
+      "stepNo": 14,
+      "title": "Rate limiting và caching",
+      "learn": "Redis, quota theo người dùng",
+      "practice": "Giới hạn lượt gọi và cache kết quả",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 240,
+      "stepNo": 14,
+      "title": "Kiểm thử API",
+      "learn": "pytest, TestClient, mock LLM",
+      "practice": "Bộ test cho các endpoint chính",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 241,
+      "stepNo": 14,
+      "title": "Xử lý lỗi và logging",
+      "learn": "Exception handler, structured logging",
+      "practice": "Chuẩn hóa lỗi và log",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 242,
+      "stepNo": 14,
+      "title": "Mini project: backend AI",
+      "learn": "Tổng hợp",
+      "practice": "Backend chat có auth, streaming, hàng đợi",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 243,
+      "stepNo": 15,
+      "title": "Tổng quan MLOps/LLMOps",
+      "learn": "Vòng đời, khác biệt ML và LLM",
+      "practice": "Vẽ vòng đời MLOps cho dự án của bạn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 244,
+      "stepNo": 15,
+      "title": "Theo dõi thử nghiệm với MLflow",
+      "learn": "Params, metrics, artifacts",
+      "practice": "Ghi log 10 lần chạy thử nghiệm",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 245,
+      "stepNo": 15,
+      "title": "Quản lý dữ liệu với DVC",
+      "learn": "Versioning dữ liệu, pipeline",
+      "practice": "Đưa dataset vào DVC",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 246,
+      "stepNo": 15,
+      "title": "Model Registry",
+      "learn": "Phiên bản, stage, promotion",
+      "practice": "Đăng ký và đẩy model qua các giai đoạn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 247,
+      "stepNo": 15,
+      "title": "CI/CD với GitHub Actions",
+      "learn": "Lint, test, build, deploy",
+      "practice": "Pipeline CI cho repo AI",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 248,
+      "stepNo": 15,
+      "title": "Kiểm thử mã ML",
+      "learn": "Unit test, data validation, test model",
+      "practice": "Thêm kiểm tra dữ liệu và mô hình",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 249,
+      "stepNo": 15,
+      "title": "Pipeline đánh giá mô hình",
+      "learn": "Đánh giá tự động, ngưỡng chấp nhận",
+      "practice": "Gate chất lượng trong CI",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 250,
+      "stepNo": 15,
+      "title": "Đánh giá LLM",
+      "learn": "Golden set, LLM-as-judge, regression",
+      "practice": "Bộ đánh giá LLM chạy trong CI",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 251,
+      "stepNo": 15,
+      "title": "Observability: tracing",
+      "learn": "Langfuse/OpenTelemetry, trace, span",
+      "practice": "Gắn tracing vào ứng dụng RAG",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 252,
+      "stepNo": 15,
+      "title": "Giám sát và drift",
+      "learn": "Data drift, concept drift, cảnh báo",
+      "practice": "Dashboard giám sát đơn giản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 253,
+      "stepNo": 15,
+      "title": "Quản lý phiên bản prompt",
+      "learn": "Prompt registry, rollout",
+      "practice": "Version hóa prompt và so sánh",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 254,
+      "stepNo": 15,
+      "title": "A/B test và canary",
+      "learn": "Phân luồng, đo lường, rollback",
+      "practice": "Thiết kế thử nghiệm A/B cho prompt",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 255,
+      "stepNo": 15,
+      "title": "Giám sát chi phí",
+      "learn": "Token, chi phí theo người dùng, ngân sách",
+      "practice": "Dashboard chi phí",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 256,
+      "stepNo": 15,
+      "title": "Mini project MLOps",
+      "learn": "Tổng hợp",
+      "practice": "Đưa dự án trước đó qua pipeline CI, tracking, tracing",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 257,
+      "stepNo": 16,
+      "title": "Docker cơ bản",
+      "learn": "Image, container, volume, network",
+      "practice": "Đóng gói một API vào container",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 258,
+      "stepNo": 16,
+      "title": "Dockerfile cho ứng dụng AI",
+      "learn": "Multi-stage, cache, image nhỏ, GPU base image",
+      "practice": "Tối ưu Dockerfile",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 259,
+      "stepNo": 16,
+      "title": "Docker Compose",
+      "learn": "Nhiều dịch vụ, mạng, biến môi trường",
+      "practice": "Chạy API, DB, vector DB, Redis cùng lúc",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 260,
+      "stepNo": 16,
+      "title": "Cloud Computing tổng quan",
+      "learn": "IaaS/PaaS/SaaS, vùng, chi phí",
+      "practice": "So sánh chi phí 3 nhà cung cấp cho một tải mẫu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 261,
+      "stepNo": 16,
+      "title": "AWS cơ bản",
+      "learn": "EC2, S3, IAM, VPC",
+      "practice": "Tạo VM, bucket và phân quyền tối thiểu",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 262,
+      "stepNo": 16,
+      "title": "Triển khai lên AWS",
+      "learn": "ECS/Lambda, load balancer",
+      "practice": "Triển khai API lên AWS",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 263,
+      "stepNo": 16,
+      "title": "Azure",
+      "learn": "App Service, Azure OpenAI, Storage",
+      "practice": "Triển khai bản tương đương trên Azure",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 264,
+      "stepNo": 16,
+      "title": "GCP",
+      "learn": "Cloud Run, Vertex AI, GCS",
+      "practice": "Triển khai lên Cloud Run",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 265,
+      "stepNo": 16,
+      "title": "Kubernetes cơ bản",
+      "learn": "Pod, Deployment, Service",
+      "practice": "Chạy cụm local bằng kind/minikube",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 266,
+      "stepNo": 16,
+      "title": "Kubernetes: triển khai",
+      "learn": "ConfigMap, Secret, Ingress",
+      "practice": "Triển khai API lên K8s",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 267,
+      "stepNo": 16,
+      "title": "Kubernetes: autoscaling và Helm",
+      "learn": "HPA, Helm chart",
+      "practice": "Autoscale theo tải",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 268,
+      "stepNo": 16,
+      "title": "Hạ tầng GPU",
+      "learn": "Loại GPU, VRAM, chi phí, thuê GPU",
+      "practice": "Chọn GPU cho 3 workload",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 269,
+      "stepNo": 16,
+      "title": "Model Serving",
+      "learn": "vLLM, Triton, batching, quantized serving",
+      "practice": "Phục vụ model bằng vLLM và đo tải",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 270,
+      "stepNo": 16,
+      "title": "Distributed Training",
+      "learn": "Data/Model parallel, DDP, FSDP",
+      "practice": "Chạy DDP trên 2 tiến trình",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 271,
+      "stepNo": 16,
+      "title": "Ray",
+      "learn": "Task, actor, scale-out",
+      "practice": "Song song hóa một pipeline bằng Ray",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 272,
+      "stepNo": 16,
+      "title": "Ray Serve",
+      "learn": "Triển khai và scale model",
+      "practice": "Serve model bằng Ray Serve",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 273,
+      "stepNo": 16,
+      "title": "Infrastructure as Code",
+      "learn": "Terraform, tái lập hạ tầng",
+      "practice": "Mô tả hạ tầng bằng Terraform",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 274,
+      "stepNo": 16,
+      "title": "Dự án triển khai",
+      "learn": "Tổng hợp",
+      "practice": "Triển khai trọn bộ dự án lên cloud kèm CI/CD",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 275,
+      "stepNo": 17,
+      "title": "Tổng quan bảo mật AI",
+      "learn": "OWASP Top 10 cho LLM, mô hình đe dọa",
+      "practice": "Lập mô hình đe dọa cho ứng dụng RAG",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 276,
+      "stepNo": 17,
+      "title": "Prompt Injection",
+      "learn": "Direct injection, jailbreak",
+      "practice": "Thử tấn công ứng dụng của bạn",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 277,
+      "stepNo": 17,
+      "title": "Indirect Injection và phòng thủ",
+      "learn": "Injection qua tài liệu/web, tách quyền, sanitize",
+      "practice": "Thêm lớp phòng thủ đa tầng",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 278,
+      "stepNo": 17,
+      "title": "Quyền riêng tư dữ liệu",
+      "learn": "PII, ẩn danh hóa, tuân thủ GDPR/PDPD",
+      "practice": "Che PII trước khi gửi LLM",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 279,
+      "stepNo": 17,
+      "title": "Bảo mật mô hình",
+      "learn": "Model extraction, poisoning, supply chain",
+      "practice": "Kiểm tra supply chain cho model/thư viện",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 280,
+      "stepNo": 17,
+      "title": "AI Red Teaming",
+      "learn": "Quy trình, kịch bản, công cụ",
+      "practice": "Chạy red team 20 kịch bản",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 281,
+      "stepNo": 17,
+      "title": "Guardrails",
+      "learn": "Kiểm tra đầu vào/đầu ra, moderation, schema",
+      "practice": "Thêm guardrails vào pipeline",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 282,
+      "stepNo": 17,
+      "title": "Quản lý bí mật và quyền truy cập",
+      "learn": "Secret manager, least privilege, quyền tool",
+      "practice": "Rà soát quyền của agent",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 283,
+      "stepNo": 17,
+      "title": "Responsible AI",
+      "learn": "Thiên lệch, công bằng, minh bạch, giải thích",
+      "practice": "Đánh giá thiên lệch trên một mô hình",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 284,
+      "stepNo": 17,
+      "title": "Quản trị AI và quy định",
+      "learn": "EU AI Act, ISO 42001, NIST AI RMF",
+      "practice": "Lập checklist tuân thủ",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 285,
+      "stepNo": 17,
+      "title": "Kiểm toán và log",
+      "learn": "Audit trail, lưu giữ, truy vết",
+      "practice": "Thiết kế log kiểm toán không lộ dữ liệu nhạy cảm",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 286,
+      "stepNo": 17,
+      "title": "Dự án: RAG an toàn",
+      "learn": "Tổng hợp",
+      "practice": "Gia cố ứng dụng RAG và viết báo cáo bảo mật",
+      "estimatedMinutes": 150
+    },
+    {
+      "dayNo": 287,
+      "stepNo": 18,
+      "title": "Xác định bài toán và người dùng",
+      "learn": "Chọn niche, user persona, tiêu chí thành công",
+      "practice": "Tài liệu một trang: vấn đề, người dùng, KPI",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 288,
+      "stepNo": 18,
+      "title": "Thiết kế kiến trúc",
+      "learn": "Luồng dữ liệu, chọn model, chi phí",
+      "practice": "Sơ đồ kiến trúc và danh sách rủi ro",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 289,
+      "stepNo": 18,
+      "title": "Khởi tạo repo",
+      "learn": "Cấu trúc dự án FastAPI + frontend, CI cơ bản",
+      "practice": "Repo chạy được với endpoint /health",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 290,
+      "stepNo": 18,
+      "title": "Gọi LLM và streaming",
+      "learn": "Tích hợp API, SSE",
+      "practice": "Endpoint chat có streaming",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 291,
+      "stepNo": 18,
+      "title": "Lịch sử hội thoại",
+      "learn": "Lưu tin nhắn, ngữ cảnh",
+      "practice": "Hội thoại nhiều lượt lưu DB",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 292,
+      "stepNo": 18,
+      "title": "Memory và tóm tắt",
+      "learn": "Tóm tắt dài, memory người dùng",
+      "practice": "Chatbot nhớ ngữ cảnh dài",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 293,
+      "stepNo": 18,
+      "title": "System prompt và persona",
+      "learn": "Giọng điệu, phạm vi, từ chối",
+      "practice": "Bộ prompt có version",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 294,
+      "stepNo": 18,
+      "title": "Giao diện chat",
+      "learn": "React/Next.js, streaming UI",
+      "practice": "UI chat hoàn chỉnh",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 295,
+      "stepNo": 18,
+      "title": "Xác thực và lưu trữ",
+      "learn": "Đăng nhập, phân tách dữ liệu",
+      "practice": "Đa người dùng",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 296,
+      "stepNo": 18,
+      "title": "Guardrails và moderation",
+      "learn": "Lọc đầu vào/đầu ra, giới hạn",
+      "practice": "Chặn nội dung lạc đề và độc hại",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 297,
+      "stepNo": 18,
+      "title": "Kiểm thử và đánh giá",
+      "learn": "Golden set, test tự động",
+      "practice": "Báo cáo chất lượng",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 298,
+      "stepNo": 18,
+      "title": "Docker và triển khai",
+      "learn": "Đóng gói, deploy",
+      "practice": "URL công khai",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 299,
+      "stepNo": 18,
+      "title": "Observability",
+      "learn": "Tracing, chi phí",
+      "practice": "Dashboard giám sát",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 300,
+      "stepNo": 18,
+      "title": "Beta và feedback",
+      "learn": "Mời 5-10 người dùng thật, thu phản hồi",
+      "practice": "Danh sách phản hồi có ưu tiên",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 301,
+      "stepNo": 18,
+      "title": "Cải thiện và hoàn thiện",
+      "learn": "Sửa theo feedback, README, demo",
+      "practice": "Bản phát hành v1 và video demo",
+      "estimatedMinutes": 150,
+      "project": "Chatbot"
+    },
+    {
+      "dayNo": 302,
+      "stepNo": 18,
+      "title": "Phân tích yêu cầu",
+      "learn": "Bài toán tra cứu tài liệu nội bộ, phân quyền",
+      "practice": "Đặc tả yêu cầu và tiêu chí đánh giá",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 303,
+      "stepNo": 18,
+      "title": "Chuẩn bị bộ tài liệu",
+      "learn": "Thu thập tài liệu mẫu, gán nhãn",
+      "practice": "Corpus 100+ tài liệu",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 304,
+      "stepNo": 18,
+      "title": "Pipeline nạp dữ liệu",
+      "learn": "Ingestion bất đồng bộ, idempotent",
+      "practice": "Upload và xử lý nền",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 305,
+      "stepNo": 18,
+      "title": "Phân tích cú pháp",
+      "learn": "PDF, DOCX, bảng, OCR",
+      "practice": "Trích văn bản chất lượng cao",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 306,
+      "stepNo": 18,
+      "title": "Chunking",
+      "learn": "Chiến lược theo cấu trúc",
+      "practice": "Thử nghiệm và chọn chiến lược",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 307,
+      "stepNo": 18,
+      "title": "Embedding và lập chỉ mục",
+      "learn": "Chọn model, vector DB, metadata",
+      "practice": "Index với metadata đầy đủ",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 308,
+      "stepNo": 18,
+      "title": "Truy hồi hybrid",
+      "learn": "BM25 + vector + lọc quyền",
+      "practice": "Retriever hybrid",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 309,
+      "stepNo": 18,
+      "title": "Reranking",
+      "learn": "Thêm reranker, đo hiệu quả",
+      "practice": "Điểm truy hồi cải thiện có số liệu",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 310,
+      "stepNo": 18,
+      "title": "Sinh câu trả lời có trích dẫn",
+      "learn": "Prompt grounded, từ chối khi thiếu căn cứ",
+      "practice": "Câu trả lời kèm nguồn",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 311,
+      "stepNo": 18,
+      "title": "API",
+      "learn": "Endpoint hỏi đáp, upload, streaming",
+      "practice": "API tài liệu hóa bằng OpenAPI",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 312,
+      "stepNo": 18,
+      "title": "Giao diện",
+      "learn": "Upload, chat, hiển thị nguồn",
+      "practice": "UI hoàn chỉnh",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 313,
+      "stepNo": 18,
+      "title": "Phân quyền",
+      "learn": "Theo tài liệu và nhóm người dùng",
+      "practice": "Kiểm thử rò rỉ quyền",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 314,
+      "stepNo": 18,
+      "title": "Bộ đánh giá",
+      "learn": "Tạo 100 câu hỏi vàng",
+      "practice": "Dataset đánh giá",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 315,
+      "stepNo": 18,
+      "title": "Chạy RAGAS và phân tích",
+      "learn": "Faithfulness, relevance, recall",
+      "practice": "Báo cáo lỗi",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 316,
+      "stepNo": 18,
+      "title": "Tối ưu",
+      "learn": "Sửa top lỗi, cache, độ trễ",
+      "practice": "Chất lượng và tốc độ cải thiện",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 317,
+      "stepNo": 18,
+      "title": "Bảo mật",
+      "learn": "Chống injection, che PII",
+      "practice": "Báo cáo red team ngắn",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 318,
+      "stepNo": 18,
+      "title": "Triển khai",
+      "learn": "Docker Compose hoặc cloud",
+      "practice": "Hệ thống chạy công khai",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 319,
+      "stepNo": 18,
+      "title": "Demo và thử nghiệm với người dùng",
+      "learn": "Chạy thử với một nhóm thật",
+      "practice": "Báo cáo pilot và bài học",
+      "estimatedMinutes": 150,
+      "project": "RAG"
+    },
+    {
+      "dayNo": 320,
+      "stepNo": 18,
+      "title": "Yêu cầu và phạm vi",
+      "learn": "Chọn tác vụ: giải thích, refactor, viết test",
+      "practice": "Đặc tả và ví dụ đầu vào/đầu ra",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 321,
+      "stepNo": 18,
+      "title": "Kiến trúc CLI/extension",
+      "learn": "Chọn dạng sản phẩm, luồng agent",
+      "practice": "Sơ đồ kiến trúc",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 322,
+      "stepNo": 18,
+      "title": "Đọc và lập chỉ mục repo",
+      "learn": "Duyệt file, bỏ qua file không cần",
+      "practice": "Bản đồ repo",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 323,
+      "stepNo": 18,
+      "title": "Chunking theo AST",
+      "learn": "Tree-sitter, hàm/lớp là đơn vị",
+      "practice": "Chunker theo cấu trúc code",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 324,
+      "stepNo": 18,
+      "title": "Tìm kiếm code",
+      "learn": "Embedding code, hybrid",
+      "practice": "Truy vấn ngôn ngữ tự nhiên ra code liên quan",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 325,
+      "stepNo": 18,
+      "title": "Tool đọc/ghi file",
+      "learn": "Tool an toàn có giới hạn đường dẫn",
+      "practice": "Agent sửa được file",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 326,
+      "stepNo": 18,
+      "title": "Tool chạy test/lệnh",
+      "learn": "Sandbox, timeout, quyền",
+      "practice": "Agent chạy test và đọc kết quả",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 327,
+      "stepNo": 18,
+      "title": "Vòng lặp agent",
+      "learn": "Lập kế hoạch, sửa, chạy lại",
+      "practice": "Sửa lỗi tự động trên bài mẫu",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 328,
+      "stepNo": 18,
+      "title": "Diff và patch",
+      "learn": "Sinh diff, áp dụng, hoàn tác",
+      "practice": "Thay đổi có thể xem lại",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 329,
+      "stepNo": 18,
+      "title": "Giải thích và refactor",
+      "learn": "Prompt chuyên biệt, giữ hành vi",
+      "practice": "Refactor có test bảo vệ",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 330,
+      "stepNo": 18,
+      "title": "Sinh unit test",
+      "learn": "Phủ nhánh, chạy kiểm tra",
+      "practice": "Tự sinh test cho module",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 331,
+      "stepNo": 18,
+      "title": "Quản lý ngữ cảnh",
+      "learn": "Chọn file liên quan, giới hạn token",
+      "practice": "Giảm chi phí mà giữ chất lượng",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 332,
+      "stepNo": 18,
+      "title": "An toàn và sandbox",
+      "learn": "Chặn lệnh nguy hiểm, xác nhận",
+      "practice": "Chính sách quyền",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 333,
+      "stepNo": 18,
+      "title": "Đánh giá",
+      "learn": "Bộ 20 tác vụ nhỏ, đo tỉ lệ thành công",
+      "practice": "Báo cáo đánh giá",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 334,
+      "stepNo": 18,
+      "title": "Đóng gói",
+      "learn": "CLI cài đặt được, tài liệu",
+      "practice": "Phát hành lên PyPI hoặc GitHub Release",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 335,
+      "stepNo": 18,
+      "title": "Demo",
+      "learn": "Quay video, viết case study",
+      "practice": "Bài giới thiệu dự án",
+      "estimatedMinutes": 150,
+      "project": "Code"
+    },
+    {
+      "dayNo": 336,
+      "stepNo": 18,
+      "title": "Xác định bài toán",
+      "learn": "Chọn miền: sản phẩm hoặc nội dung, chỉ số",
+      "practice": "Đặc tả bài toán và dữ liệu",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 337,
+      "stepNo": 18,
+      "title": "Thu thập dữ liệu",
+      "learn": "Dataset công khai hoặc tự thu thập",
+      "practice": "Dữ liệu tương tác người-mục",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 338,
+      "stepNo": 18,
+      "title": "EDA",
+      "learn": "Phân phối, độ thưa, cold start",
+      "practice": "Báo cáo EDA",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 339,
+      "stepNo": 18,
+      "title": "Baseline phổ biến",
+      "learn": "Popularity, recent",
+      "practice": "Baseline và metric ban đầu",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 340,
+      "stepNo": 18,
+      "title": "Content-based",
+      "learn": "TF-IDF/embedding mục",
+      "practice": "Gợi ý theo nội dung",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 341,
+      "stepNo": 18,
+      "title": "Collaborative filtering",
+      "learn": "User-based, item-based",
+      "practice": "Gợi ý cộng tác",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 342,
+      "stepNo": 18,
+      "title": "Matrix Factorization",
+      "learn": "ALS/SVD",
+      "practice": "Mô hình nhân tử hóa",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 343,
+      "stepNo": 18,
+      "title": "Embedding và ANN",
+      "learn": "Two-tower khái quát, tìm kiếm gần đúng",
+      "practice": "Gợi ý dựa embedding",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 344,
+      "stepNo": 18,
+      "title": "Hybrid",
+      "learn": "Kết hợp tín hiệu, xử lý cold start",
+      "practice": "Mô hình hybrid",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 345,
+      "stepNo": 18,
+      "title": "LLM giải thích và rerank",
+      "learn": "Lý do gợi ý, rerank bằng LLM",
+      "practice": "Gợi ý kèm giải thích",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 346,
+      "stepNo": 18,
+      "title": "Đánh giá offline",
+      "learn": "Precision@k, Recall@k, nDCG, đa dạng",
+      "practice": "Bảng so sánh các mô hình",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 347,
+      "stepNo": 18,
+      "title": "API phục vụ",
+      "learn": "Endpoint gợi ý, cache",
+      "practice": "API độ trễ thấp",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 348,
+      "stepNo": 18,
+      "title": "Thiết kế A/B test",
+      "learn": "Chỉ số, phân luồng, kích thước mẫu",
+      "practice": "Kế hoạch thử nghiệm",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 349,
+      "stepNo": 18,
+      "title": "Giao diện",
+      "learn": "Trang demo gợi ý",
+      "practice": "UI hiển thị gợi ý",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 350,
+      "stepNo": 18,
+      "title": "Triển khai",
+      "learn": "Đóng gói và deploy",
+      "practice": "Hệ thống chạy công khai",
+      "estimatedMinutes": 150,
+      "project": "Recsys"
+    },
+    {
+      "dayNo": 351,
+      "stepNo": 18,
+      "title": "Yêu cầu và phạm vi",
+      "learn": "Loại câu hỏi nghiên cứu, định dạng báo cáo",
+      "practice": "Đặc tả và ví dụ",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 352,
+      "stepNo": 18,
+      "title": "Tool tìm kiếm web",
+      "learn": "API tìm kiếm, lọc nguồn",
+      "practice": "Tool tìm kiếm tin cậy",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 353,
+      "stepNo": 18,
+      "title": "Tool đọc và phân tích trang",
+      "learn": "Fetch, trích nội dung, chống nhiễu",
+      "practice": "Tool đọc trang sạch",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 354,
+      "stepNo": 18,
+      "title": "Planner",
+      "learn": "Phân rã câu hỏi thành truy vấn con",
+      "practice": "Kế hoạch nghiên cứu tự động",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 355,
+      "stepNo": 18,
+      "title": "Sub-agent",
+      "learn": "Agent chuyên trách theo chủ đề",
+      "practice": "Nhiều agent chạy song song",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 356,
+      "stepNo": 18,
+      "title": "Bộ nhớ ghi chú",
+      "learn": "Lưu phát hiện, loại trùng",
+      "practice": "Sổ ghi chú nghiên cứu",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 357,
+      "stepNo": 18,
+      "title": "Tổng hợp và trích dẫn",
+      "learn": "Hợp nhất, đối chiếu nguồn, nêu mâu thuẫn",
+      "practice": "Bản tổng hợp có trích dẫn",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 358,
+      "stepNo": 18,
+      "title": "Sinh báo cáo",
+      "learn": "Cấu trúc báo cáo, định dạng",
+      "practice": "Báo cáo Markdown hoàn chỉnh",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 359,
+      "stepNo": 18,
+      "title": "Điều phối bằng LangGraph",
+      "learn": "Đồ thị trạng thái, checkpoint",
+      "practice": "Workflow ổn định",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 360,
+      "stepNo": 18,
+      "title": "Đánh giá",
+      "learn": "Độ chính xác trích dẫn, độ phủ, chi phí",
+      "practice": "Bộ đánh giá",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 361,
+      "stepNo": 18,
+      "title": "Chi phí và guardrail",
+      "learn": "Giới hạn bước, ngân sách, chống injection",
+      "practice": "Chính sách an toàn",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 362,
+      "stepNo": 18,
+      "title": "Giao diện",
+      "learn": "Nhập câu hỏi, theo dõi tiến độ, xem báo cáo",
+      "practice": "UI hoàn chỉnh",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 363,
+      "stepNo": 18,
+      "title": "Triển khai",
+      "learn": "Deploy kèm hàng đợi",
+      "practice": "Hệ thống chạy công khai",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 364,
+      "stepNo": 18,
+      "title": "Ra mắt và tìm người dùng",
+      "learn": "Landing page, đăng bài, thu 10 người dùng thật",
+      "practice": "Danh sách người dùng và phản hồi",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    },
+    {
+      "dayNo": 365,
+      "stepNo": 18,
+      "title": "Portfolio và CV",
+      "learn": "Case study, số liệu, kể câu chuyện sản phẩm",
+      "practice": "Portfolio 5 dự án và CV cập nhật",
+      "estimatedMinutes": 150,
+      "project": "Agent"
+    }
+  ]
+}
