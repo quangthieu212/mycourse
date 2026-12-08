@@ -1,0 +1,7 @@
+.next
+out
+node_modules
+docs
+data/roadmap.json
+playwright-report
+test-results
