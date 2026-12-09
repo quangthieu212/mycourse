@@ -30,7 +30,7 @@ export default function RootLayout({
         <header className="border-b border-neutral-200 dark:border-neutral-800">
           <nav
             aria-label="Chính"
-            className="mx-auto flex max-w-5xl items-center gap-6 px-4 py-3 text-sm"
+            className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-3 text-sm"
           >
             <Link href="/" className="font-semibold">
               AI Engineer 2027
@@ -40,6 +40,18 @@ export default function RootLayout({
             </Link>
             <Link href="/today/" className="text-neutral-600 hover:underline dark:text-neutral-400">
               Hôm nay
+            </Link>
+            <Link
+              href="/calendar/"
+              className="text-neutral-600 hover:underline dark:text-neutral-400"
+            >
+              Lịch
+            </Link>
+            <Link
+              href="/progress/"
+              className="text-neutral-600 hover:underline dark:text-neutral-400"
+            >
+              Tiến độ
             </Link>
           </nav>
         </header>
