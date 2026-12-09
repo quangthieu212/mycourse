@@ -48,10 +48,14 @@ export interface DayChecklist {
   output: boolean;
 }
 
+export type ChecklistKey = keyof DayChecklist;
+
 export interface UserState {
-  /** ISO date, mặc định 2027-01-01 */
+  /** ISO date (YYYY-MM-DD); chuỗi rỗng = chưa onboarding (gợi ý mặc định 2027-01-01) */
   startDate: string;
   track: Track | "all";
+  /** Thời lượng học dự kiến mỗi ngày (phút) */
+  minutesPerDay: number;
   progress: Record<number, DayProgress>;
   checklist: Record<number, DayChecklist>;
   /** Số ngày đã dời lịch */

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DayTracker } from "@/components/DayTracker";
 import { TrackBadge } from "@/components/TrackBadge";
 import {
   getAdjacentDays,
@@ -93,6 +94,8 @@ export default async function DayPage({ params }: { params: Params }) {
         </h2>
         <p className="mt-2">{day.practice}</p>
       </section>
+
+      <DayTracker dayNo={day.dayNo} project={day.project} />
 
       <nav
         aria-label="Chuyển ngày"

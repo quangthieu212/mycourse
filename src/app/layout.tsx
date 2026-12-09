@@ -38,6 +38,9 @@ export default function RootLayout({
             <Link href="/" className="text-neutral-600 hover:underline dark:text-neutral-400">
               Lộ trình
             </Link>
+            <Link href="/today/" className="text-neutral-600 hover:underline dark:text-neutral-400">
+              Hôm nay
+            </Link>
           </nav>
         </header>
         <main id="main" className="mx-auto max-w-5xl px-4 py-8">
