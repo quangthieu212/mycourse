@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Link from "next/link";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { THEME_INIT_SCRIPT } from "@/lib/theme-script";
 import "./globals.css";
 
 const inter = Inter({
@@ -19,7 +21,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi">
+    <html lang="vi" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
       <body className={`${inter.variable} antialiased`}>
         <a
           href="#main"
@@ -53,6 +58,15 @@ export default function RootLayout({
             >
               Tiến độ
             </Link>
+            <Link
+              href="/settings/"
+              className="text-neutral-600 hover:underline dark:text-neutral-400"
+            >
+              Cài đặt
+            </Link>
+            <div className="ml-auto">
+              <ThemeToggle />
+            </div>
           </nav>
         </header>
         <main id="main" className="mx-auto max-w-5xl px-4 py-8">

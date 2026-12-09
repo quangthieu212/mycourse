@@ -1,20 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import {
-  currentDayNo,
-  getStatus,
-  overallStats,
-  overdueDays,
-  shiftSchedule,
-  streak,
-} from "@/lib/progress";
+import { currentDayNo, getStatus, overallStats, overdueDays, streak } from "@/lib/progress";
 import { getDay, getStep, getTotalDays, padStepNo } from "@/lib/roadmap";
 import { calendarDate, diffDays, formatDateVi, localISODate } from "@/lib/schedule";
-import { updateUserState, useUserState } from "@/lib/store";
+import { useUserState } from "@/lib/store";
 import type { Day } from "@/types";
 import { DayTracker, StatusPill } from "./DayTracker";
 import { Onboarding } from "./Onboarding";
+import { OverduePanel } from "./OverduePanel";
 import { ProgressBar } from "./ProgressBar";
 import { TrackBadge } from "./TrackBadge";
 
@@ -105,26 +99,7 @@ export function TodayView() {
         </div>
       </div>
 
-      {overdue.length > 0 && (
-        <div
-          role="status"
-          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300 bg-amber-50 p-4 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-100"
-        >
-          <p>
-            {`Bạn đang trễ ${overdue.length} ngày. `}
-            <Link href={`/day/${overdue[0]}/`} className="font-medium underline">
-              {`Học bù ngày ${overdue[0]}`}
-            </Link>
-          </p>
-          <button
-            type="button"
-            onClick={() => updateUserState((s) => shiftSchedule(s, overdue.length))}
-            className="rounded-lg bg-amber-600 px-4 py-2 text-sm font-medium text-white hover:bg-amber-700"
-          >
-            {`Dời lịch ${overdue.length} ngày`}
-          </button>
-        </div>
-      )}
+      {overdue.length > 0 && <OverduePanel state={state} overdue={overdue} />}
 
       {notStarted && (
         <p

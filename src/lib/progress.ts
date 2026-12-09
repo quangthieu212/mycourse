@@ -1,4 +1,4 @@
-import type { ChecklistKey, DayChecklist, DayStatus, Step, UserState } from "@/types";
+import type { ChecklistKey, DayChecklist, DayStatus, Step, Track, UserState } from "@/types";
 import { dayNoOnDate } from "./schedule";
 
 export const EMPTY_CHECKLIST: DayChecklist = { learn: false, practice: false, output: false };
@@ -112,6 +112,43 @@ export function setNote(state: UserState, dayNo: number, note: string): UserStat
 /** Dồn lịch: đẩy toàn bộ lịch về sau N ngày (§6). */
 export function shiftSchedule(state: UserState, days: number): UserState {
   return { ...state, shiftDays: state.shiftDays + days };
+}
+
+/** Bước/ngày thuộc track `stepTrack` có khớp lựa chọn `filter` của người dùng không. */
+export function matchesTrack(stepTrack: Track, filter: UserState["track"]): boolean {
+  return filter === "all" || filter === "both" || stepTrack === "both" || stepTrack === filter;
+}
+
+/**
+ * Gợi ý ngày nên bỏ qua trước (§6): các ngày trễ có track không khớp lựa chọn
+ * của người dùng. Nếu không có ngày nào như vậy thì gợi ý toàn bộ ngày trễ.
+ */
+export function suggestSkips(
+  overdue: number[],
+  trackOf: (dayNo: number) => Track,
+  filter: UserState["track"],
+): number[] {
+  const mismatched = overdue.filter((d) => !matchesTrack(trackOf(d), filter));
+  return mismatched.length > 0 ? mismatched : [...overdue];
+}
+
+/** Đánh dấu bỏ qua nhiều ngày một lúc (chỉ đổi ngày đang todo). */
+export function skipDays(state: UserState, days: number[]): UserState {
+  const progress = { ...state.progress };
+  for (const d of days) {
+    const prev = progress[d];
+    if (prev && prev.status !== "todo") continue;
+    progress[d] = { ...prev, status: "skipped" };
+  }
+  return { ...state, progress };
+}
+
+/** Đổi thiết lập lịch; tiến độ (progress, checklist) giữ nguyên. */
+export function updateSettings(
+  state: UserState,
+  input: Partial<Pick<UserState, "startDate" | "track" | "minutesPerDay" | "shiftDays">>,
+): UserState {
+  return { ...state, ...input };
 }
 
 export function completeOnboarding(

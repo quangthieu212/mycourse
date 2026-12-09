@@ -1,15 +1,24 @@
 "use client";
 
-import { overallStats, stepPercent } from "@/lib/progress";
-import { useUserState } from "@/lib/store";
-import type { Step } from "@/types";
+import { matchesTrack, overallStats, stepPercent, updateSettings } from "@/lib/progress";
+import { TRACK_ICON, TRACK_LABEL } from "@/lib/roadmap";
+import { updateUserState, useUserState } from "@/lib/store";
+import type { Step, UserState } from "@/types";
 import { ProgressBar } from "./ProgressBar";
 import { StepCard } from "./StepCard";
 
-/** Lưới 18 bước kèm tiến độ thật đọc từ localStorage. */
+const FILTERS: { value: UserState["track"]; label: string }[] = [
+  { value: "all", label: "Tất cả" },
+  { value: "research", label: `${TRACK_ICON.research} ${TRACK_LABEL.research}` },
+  { value: "builder", label: `${TRACK_ICON.builder} ${TRACK_LABEL.builder}` },
+];
+
+/** Lưới 18 bước kèm tiến độ thật đọc từ localStorage và nút lọc theo track. */
 export function StepGrid({ steps, totalDays }: { steps: Step[]; totalDays: number }) {
   const state = useUserState();
   const overall = state ? overallStats(state, totalDays) : undefined;
+  const filter = state?.track === "both" ? "all" : (state?.track ?? "all");
+  const visible = steps.filter((s) => matchesTrack(s.track, filter));
 
   return (
     <>
@@ -21,8 +30,29 @@ export function StepGrid({ steps, totalDays }: { steps: Step[]; totalDays: numbe
             : "Đang tải tiến độ…"}
         </p>
       </div>
-      <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {steps.map((step) => (
+      <div
+        role="group"
+        aria-label="Lọc theo track"
+        className="mt-6 flex flex-wrap items-center gap-2"
+      >
+        {FILTERS.map((f) => (
+          <button
+            key={f.value}
+            type="button"
+            aria-pressed={filter === f.value}
+            disabled={!state}
+            onClick={() => updateUserState((s) => updateSettings(s, { track: f.value }))}
+            className="rounded-full border border-neutral-300 px-3 py-1 text-sm hover:bg-neutral-100 disabled:opacity-50 aria-pressed:border-emerald-600 aria-pressed:bg-emerald-600 aria-pressed:text-white dark:border-neutral-700 dark:hover:bg-neutral-800 dark:aria-pressed:border-emerald-500 dark:aria-pressed:bg-emerald-600"
+          >
+            {f.label}
+          </button>
+        ))}
+        <span className="text-sm text-neutral-600 dark:text-neutral-400" data-testid="step-count">
+          {`${visible.length}/${steps.length} bước`}
+        </span>
+      </div>
+      <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {visible.map((step) => (
           <li key={step.no} className="flex">
             <StepCard step={step} progress={state ? stepPercent(state, step) : 0} />
           </li>
