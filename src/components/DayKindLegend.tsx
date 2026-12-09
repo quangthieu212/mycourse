@@ -12,10 +12,10 @@ export const DAY_KIND_LABEL: Record<DayKind, string> = {
 
 /** Màu nền ô (lịch, heatmap, chú thích). */
 export const DAY_KIND_BG: Record<DayKind, string> = {
-  done: "bg-emerald-500 text-white",
+  done: "bg-emerald-700 text-white",
   skipped: "bg-neutral-300 text-neutral-700 dark:bg-neutral-600 dark:text-neutral-100",
   overdue: "bg-amber-300 text-amber-950 dark:bg-amber-700 dark:text-amber-50",
-  today: "bg-sky-500 text-white",
+  today: "bg-sky-700 text-white",
   upcoming: "bg-neutral-100 text-neutral-700 dark:bg-neutral-800 dark:text-neutral-300",
 };
 

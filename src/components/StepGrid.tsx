@@ -42,7 +42,7 @@ export function StepGrid({ steps, totalDays }: { steps: Step[]; totalDays: numbe
             aria-pressed={filter === f.value}
             disabled={!state}
             onClick={() => updateUserState((s) => updateSettings(s, { track: f.value }))}
-            className="rounded-full border border-neutral-300 px-3 py-1 text-sm hover:bg-neutral-100 disabled:opacity-50 aria-pressed:border-emerald-600 aria-pressed:bg-emerald-600 aria-pressed:text-white dark:border-neutral-700 dark:hover:bg-neutral-800 dark:aria-pressed:border-emerald-500 dark:aria-pressed:bg-emerald-600"
+            className="rounded-full border border-neutral-300 px-3 py-1 text-sm hover:bg-neutral-100 disabled:opacity-50 aria-pressed:border-emerald-700 aria-pressed:bg-emerald-700 aria-pressed:text-white dark:border-neutral-700 dark:hover:bg-neutral-800 dark:aria-pressed:border-emerald-500 dark:aria-pressed:bg-emerald-700"
           >
             {f.label}
           </button>

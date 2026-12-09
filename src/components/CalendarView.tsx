@@ -86,7 +86,7 @@ export function CalendarView({ totalDays }: { totalDays: number }) {
             <div
               key={w}
               role="columnheader"
-              className="py-1 text-center text-xs font-medium text-neutral-500"
+              className="py-1 text-center text-xs font-medium text-neutral-600 dark:text-neutral-400"
             >
               {w}
             </div>
@@ -119,12 +119,17 @@ export function CalendarView({ totalDays }: { totalDays: number }) {
                   <Link
                     href={`/day/${dayNo}/`}
                     data-kind={kind}
-                    aria-label={`${formatDateVi(date)}: ngày học ${dayNo}, ${DAY_KIND_LABEL[kind]}`}
                     aria-current={isToday ? "date" : undefined}
                     className={`flex aspect-square flex-col justify-between rounded-lg p-1.5 text-xs hover:opacity-80 sm:text-sm ${DAY_KIND_BG[kind]} ${ring}`}
                   >
-                    <span className="font-medium">{dateNum}</span>
-                    <span className="self-end font-mono text-[10px] opacity-80 sm:text-xs">{`#${dayNo}`}</span>
+                    <span aria-hidden className="font-medium">
+                      {dateNum}
+                    </span>
+                    <span
+                      aria-hidden
+                      className="self-end font-mono text-[10px] sm:text-xs"
+                    >{`#${dayNo}`}</span>
+                    <span className="sr-only">{`${formatDateVi(date)}: ngày học ${dayNo}, ${DAY_KIND_LABEL[kind]}`}</span>
                   </Link>
                 </div>
               );

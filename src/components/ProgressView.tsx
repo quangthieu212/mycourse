@@ -70,7 +70,7 @@ export function ProgressView({ steps, totalDays }: { steps: StepSummary[]; total
                 <div key={week[0].date} className="flex flex-col gap-[3px]">
                   <span
                     aria-hidden
-                    className="h-4 w-3 overflow-visible whitespace-nowrap text-[10px] text-neutral-500"
+                    className="h-4 w-3 overflow-visible whitespace-nowrap text-[10px] text-neutral-600 dark:text-neutral-400"
                   >
                     {firstOfMonth ? `T${Number(monthKey(firstOfMonth.date).slice(5))}` : ""}
                   </span>

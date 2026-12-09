@@ -41,7 +41,7 @@ export function OverduePanel({ state, overdue }: { state: UserState; overdue: nu
           <button
             type="button"
             onClick={() => updateUserState((s) => shiftSchedule(s, n))}
-            className="rounded-lg bg-amber-600 px-4 py-2 text-sm font-medium text-white hover:bg-amber-700"
+            className="rounded-lg bg-amber-700 px-4 py-2 text-sm font-medium text-white hover:bg-amber-800"
           >
             {`Dồn lịch ${n} ngày`}
           </button>
@@ -101,7 +101,7 @@ export function OverduePanel({ state, overdue }: { state: UserState; overdue: nu
               updateUserState((s) => skipDays(s, [...selected]));
               setSelected(null);
             }}
-            className="mt-3 rounded-lg bg-amber-600 px-4 py-2 text-sm font-medium text-white hover:bg-amber-700 disabled:opacity-50"
+            className="mt-3 rounded-lg bg-amber-700 px-4 py-2 text-sm font-medium text-white hover:bg-amber-800 disabled:opacity-50"
           >
             {`Bỏ qua ${selected.size} ngày đã chọn`}
           </button>

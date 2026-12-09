@@ -117,3 +117,26 @@ test("dark mode toggle persists across reloads", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await expect(html).toHaveClass(/dark/);
 });
+
+test("settings: reset all data requires confirmation, then shows onboarding", async ({ page }) => {
+  await seed(page);
+  await page.goto("/settings/");
+  await page.getByRole("button", { name: "Đặt lại toàn bộ dữ liệu…" }).click();
+  await page.getByRole("button", { name: "Huỷ", exact: true }).click();
+  await expect(page.getByTestId("schedule-range")).toBeVisible();
+
+  await page.getByRole("button", { name: "Đặt lại toàn bộ dữ liệu…" }).click();
+  await page.getByRole("button", { name: "Xoá dữ liệu", exact: true }).click();
+  await expect(page.getByTestId("schedule-range")).toHaveCount(0);
+  const saved = await page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? "{}"), KEY);
+  expect(saved.startDate).toBe("");
+  expect(saved.progress).toEqual({});
+});
+
+test("unknown route shows the 404 page", async ({ page }) => {
+  const res = await page.goto("/khong-ton-tai/");
+  expect(res?.status()).toBe(404);
+  await expect(page.getByRole("heading", { level: 1, name: "Không tìm thấy trang" })).toBeVisible();
+  await page.getByRole("link", { name: "Về trang tổng quan" }).click();
+  await expect(page).toHaveURL(/\/$/);
+});

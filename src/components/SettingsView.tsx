@@ -5,6 +5,7 @@ import { backupFileName, parseBackup, serializeState } from "@/lib/backup";
 import { updateSettings } from "@/lib/progress";
 import { TRACK_LABEL } from "@/lib/roadmap";
 import { calendarDate, formatDateVi, isISODate, localISODate } from "@/lib/schedule";
+import { createDefaultState } from "@/lib/storage";
 import { updateUserState, useUserState } from "@/lib/store";
 import type { UserState } from "@/types";
 import { LoadingBlock, NeedsSetup } from "./NeedsSetup";
@@ -97,7 +98,7 @@ function ScheduleForm({ state, totalDays }: { state: UserState; totalDays: numbe
         <button
           type="submit"
           disabled={!valid}
-          className="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-700 disabled:opacity-50"
+          className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800 disabled:opacity-50"
         >
           Lưu thay đổi
         </button>
@@ -193,6 +194,51 @@ function BackupSection({ state, onImported }: { state: UserState; onImported: ()
   );
 }
 
+function ResetSection({ onReset }: { onReset: () => void }) {
+  const [confirming, setConfirming] = useState(false);
+  return (
+    <section aria-labelledby="reset-title" className={CARD}>
+      <h2 id="reset-title" className="text-lg font-semibold">
+        Đặt lại
+      </h2>
+      <p className="text-sm text-neutral-600 dark:text-neutral-400">
+        Xoá toàn bộ tiến độ, ghi chú và cài đặt trên trình duyệt này. Nên xuất JSON trước khi đặt
+        lại.
+      </p>
+      {!confirming ? (
+        <div>
+          <button type="button" className={BTN} onClick={() => setConfirming(true)}>
+            Đặt lại toàn bộ dữ liệu…
+          </button>
+        </div>
+      ) : (
+        <div role="group" aria-labelledby="reset-confirm" className="space-y-3">
+          <p id="reset-confirm" className="text-sm font-medium text-red-700 dark:text-red-400">
+            Thao tác này không thể hoàn tác. Bạn chắc chắn muốn xoá?
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <button
+              type="button"
+              autoFocus
+              className="rounded-lg bg-red-700 px-4 py-2 text-sm font-medium text-white hover:bg-red-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600"
+              onClick={() => {
+                updateUserState(() => createDefaultState());
+                setConfirming(false);
+                onReset();
+              }}
+            >
+              Xoá dữ liệu
+            </button>
+            <button type="button" className={BTN} onClick={() => setConfirming(false)}>
+              Huỷ
+            </button>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
 export function SettingsView({ totalDays }: { totalDays: number }) {
   const state = useUserState();
   // Tăng sau mỗi lần nhập file để form lịch học đọc lại giá trị mới.
@@ -207,6 +253,7 @@ export function SettingsView({ totalDays }: { totalDays: number }) {
         <ScheduleForm key={imports} state={state} totalDays={totalDays} />
       )}
       {state && <BackupSection state={state} onImported={() => setImports((n) => n + 1)} />}
+      {state?.startDate && <ResetSection onReset={() => setImports((n) => n + 1)} />}
     </div>
   );
 }

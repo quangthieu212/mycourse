@@ -100,7 +100,7 @@ export function DayTracker({ dayNo, project }: { dayNo: number; project?: string
               <button
                 type="button"
                 onClick={() => set("done")}
-                className={`${BUTTON} bg-emerald-600 text-white hover:bg-emerald-700`}
+                className={`${BUTTON} bg-emerald-700 text-white hover:bg-emerald-800`}
               >
                 Hoàn thành ngày
               </button>
