@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DayTracker } from "@/components/DayTracker";
+import { LessonView } from "@/components/LessonView";
 import { TrackBadge } from "@/components/TrackBadge";
 import {
   getAdjacentDays,
@@ -12,6 +13,7 @@ import {
   padStepNo,
   parseRouteNumber,
 } from "@/lib/roadmap";
+import { getLesson } from "@/lib/lessons";
 
 type Params = Promise<{ dayNo: string }>;
 
@@ -37,6 +39,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 export default async function DayPage({ params }: { params: Params }) {
   const { day, step } = loadDay((await params).dayNo);
   const { prev, next } = getAdjacentDays(day.dayNo);
+  const lesson = getLesson(day.dayNo);
 
   return (
     <article className="mx-auto max-w-3xl">
@@ -94,6 +97,20 @@ export default async function DayPage({ params }: { params: Params }) {
         </h2>
         <p className="mt-2">{day.practice}</p>
       </section>
+
+      {lesson && (
+        <section aria-labelledby="lesson" className="mt-8">
+          <h2
+            id="lesson"
+            className="border-b border-neutral-200 pb-2 text-2xl font-bold dark:border-neutral-800"
+          >
+            Bài giảng chi tiết
+          </h2>
+          <div className="mt-4">
+            <LessonView source={lesson} />
+          </div>
+        </section>
+      )}
 
       <DayTracker dayNo={day.dayNo} project={day.project} />
 

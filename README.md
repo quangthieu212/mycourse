@@ -23,6 +23,17 @@ Lần đầu chạy E2E: `npx playwright install chromium`.
 
 E2E gồm cả quét trợ năng bằng axe-core (WCAG 2.1 A/AA, chế độ sáng và tối) ở `tests/e2e/a11y.spec.ts`.
 
+## Bài giảng chi tiết
+
+Mỗi ngày có thể có một bài giảng Markdown tại `content/days/NNN.md` (ví dụ `content/days/001.md`),
+hiển thị dưới phần tóm tắt ở trang `/day/N/`. Ngày chưa có file thì chỉ hiện tóm tắt.
+
+- Hỗ trợ GFM (bảng, checklist), công thức KaTeX (`$...$`, `$$...$$`) và tô màu code (luôn ghi tên ngôn ngữ sau dấu mở khối code).
+- Không dùng H1 và HTML thô. Các mục bắt buộc, theo thứ tự: Mục tiêu → Lý thuyết → Thực hành →
+  Tự kiểm tra → Lời giải gợi ý → Tài liệu tham khảo → Chuẩn bị cho ngày mai
+  (kiểm tra bởi `tests/unit/lessons.test.ts`).
+- Bài được render sẵn lúc build; sửa xong chạy lại `npm run build`.
+
 ## Triển khai
 
 Ứng dụng là site tĩnh (`out/`), không cần server; dữ liệu người dùng nằm trong `localStorage`.
