@@ -17,7 +17,13 @@ export function createDefaultState(): UserState {
     checklist: {},
     shiftDays: 0,
     hiddenSteps: [],
+    reminderTime: "",
   };
+}
+
+/** "HH:MM" 24 giờ. */
+export function isReminderTime(value: unknown): value is string {
+  return typeof value === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -85,6 +91,9 @@ export function parseUserState(value: unknown): UserState | null {
   const hiddenSteps = value.hiddenSteps ?? defaults.hiddenSteps;
   if (!Array.isArray(hiddenSteps) || !hiddenSteps.every((n) => Number.isInteger(n))) return null;
 
+  const reminderTime = value.reminderTime ?? defaults.reminderTime;
+  if (reminderTime !== "" && !isReminderTime(reminderTime)) return null;
+
   const progress = parseProgress(value.progress ?? {});
   const checklist = parseChecklist(value.checklist ?? {});
   if (!progress || !checklist) return null;
@@ -97,6 +106,7 @@ export function parseUserState(value: unknown): UserState | null {
     checklist,
     shiftDays,
     hiddenSteps: hiddenSteps as number[],
+    reminderTime: reminderTime as string,
   };
 }
 

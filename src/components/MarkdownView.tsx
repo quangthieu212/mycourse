@@ -1,5 +1,6 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { taskItem } from "./markdown-a11y";
 
 /** Hiển thị Markdown an toàn (không render HTML thô). */
 export function MarkdownView({ source }: { source: string }) {
@@ -8,6 +9,12 @@ export function MarkdownView({ source }: { source: string }) {
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
+          pre: ({ node: _node, ...props }) => <pre tabIndex={0} {...props} />,
+          li: ({ node: _node, className, children, ...props }) => (
+            <li className={className} {...props}>
+              {className?.includes("task-list-item") ? taskItem(children) : children}
+            </li>
+          ),
           a: ({ href, children }) => (
             <a href={href} target="_blank" rel="noopener noreferrer">
               {children}

@@ -125,6 +125,7 @@ interface UserState {
   checklist: Record<number, { learn: boolean; practice: boolean; output: boolean }>;
   shiftDays: number;        // số ngày đã dời lịch
   hiddenSteps: number[];
+  reminderTime: string;     // "HH:MM" hoặc "" (tắt); MVP chỉ lưu, nhắc thật ở F11
 }
 ```
 

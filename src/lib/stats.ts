@@ -41,6 +41,24 @@ export function dayNoAt(state: UserState, date: string, totalDays: number): numb
   return n >= 1 && n <= totalDays ? n : undefined;
 }
 
+/** Thứ Hai của tuần chứa ngày `iso`. */
+export function weekStart(iso: string): string {
+  return addDays(iso, -weekdayMon0(iso));
+}
+
+/** 7 ngày (thứ Hai → Chủ nhật) của tuần chứa `iso`. */
+export function weekDates(iso: string): string[] {
+  const start = weekStart(iso);
+  return Array.from({ length: 7 }, (_, i) => addDays(start, i));
+}
+
+/** Nhãn tuần, ví dụ "07/12 – 13/12/2026". */
+export function weekLabel(iso: string): string {
+  const [first, , , , , , last] = weekDates(iso);
+  const dm = (d: string) => `${d.slice(8)}/${d.slice(5, 7)}`;
+  return `Tuần ${dm(first)} – ${dm(last)}/${last.slice(0, 4)}`;
+}
+
 /** Các tháng lịch mà lộ trình đi qua, theo thứ tự. */
 export function scheduleMonths(state: UserState, totalDays: number): string[] {
   if (!state.startDate) return [];

@@ -10,7 +10,10 @@ import {
   monthLabel,
   monthStats,
   scheduleMonths,
+  weekDates,
   weekdayMon0,
+  weekLabel,
+  weekStart,
 } from "@/lib/stats";
 import { createDefaultState } from "@/lib/storage";
 import type { DayStatus, UserState } from "@/types";
@@ -126,5 +129,28 @@ describe("heatmapWeeks", () => {
     expect(weeks[0][6].kind).toBe("today");
     expect(weeks.flat().filter((c) => c.dayNo)).toHaveLength(365);
     expect(weeks.at(-1)![4]).toMatchObject({ date: "2027-12-31", dayNo: 365, kind: "upcoming" });
+  });
+});
+
+describe("week helpers", () => {
+  it("weekStart trả về thứ Hai, kể cả qua ranh giới tháng/năm", () => {
+    expect(weekStart("2026-12-11")).toBe("2026-12-07");
+    expect(weekStart("2026-12-07")).toBe("2026-12-07");
+    expect(weekStart("2026-12-13")).toBe("2026-12-07");
+    expect(weekStart("2027-01-01")).toBe("2026-12-28");
+  });
+  it("weekDates có 7 ngày liên tiếp từ thứ Hai", () => {
+    expect(weekDates("2027-01-01")).toEqual([
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+    ]);
+  });
+  it("weekLabel", () => {
+    expect(weekLabel("2027-01-01")).toBe("Tuần 28/12 – 03/01/2027");
   });
 });

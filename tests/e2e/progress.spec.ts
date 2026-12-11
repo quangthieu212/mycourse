@@ -93,3 +93,20 @@ test("day page: skip status and Markdown note persist after reload", async ({ pa
   await page.getByRole("button", { name: "Đánh dấu chưa học" }).click();
   await expect(page.getByTestId("day-status")).toHaveText("Chưa học");
 });
+
+test("step page: skip whole topic, then undo", async ({ page }) => {
+  await onboard(page, isoDaysAgo(0));
+  await page.goto("/steps/2/");
+  const counts = page.getByTestId("step-status-counts");
+  await expect(counts).toHaveText("Đã học 0 · Bỏ qua 0 · Còn lại 20");
+
+  await page.getByRole("button", { name: "Đánh dấu bỏ qua chủ đề này" }).click();
+  await page.getByRole("button", { name: "Xác nhận bỏ qua" }).click();
+  await expect(counts).toHaveText("Đã học 0 · Bỏ qua 20 · Còn lại 0");
+
+  await page.reload();
+  await expect(counts).toHaveText("Đã học 0 · Bỏ qua 20 · Còn lại 0");
+
+  await page.getByRole("button", { name: "Hoàn tác bỏ qua" }).click();
+  await expect(counts).toHaveText("Đã học 0 · Bỏ qua 0 · Còn lại 20");
+});

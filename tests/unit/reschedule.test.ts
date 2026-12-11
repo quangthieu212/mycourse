@@ -6,6 +6,9 @@ import {
   setDayStatus,
   setNote,
   skipDays,
+  skipStep,
+  stepStatusCounts,
+  unskipStep,
   suggestSkips,
   updateSettings,
 } from "@/lib/progress";
@@ -73,5 +76,32 @@ describe("backup", () => {
   });
   it("đặt tên file theo ngày", () => {
     expect(backupFileName("2027-01-15")).toBe("ai-roadmap-2027-01-15.json");
+  });
+});
+
+describe("skipStep / unskipStep", () => {
+  const step = { dayStart: 10, dayEnd: 14 };
+
+  it("bỏ qua mọi ngày chưa học của bước, giữ ngày đã xong", () => {
+    let s = setDayStatus(createDefaultState(), 11, "done");
+    s = skipStep(s, step);
+    expect([10, 11, 12, 13, 14].map((d) => getStatus(s, d))).toEqual([
+      "skipped",
+      "done",
+      "skipped",
+      "skipped",
+      "skipped",
+    ]);
+    expect(getStatus(s, 9)).toBe("todo");
+    expect(getStatus(s, 15)).toBe("todo");
+    expect(stepStatusCounts(s, step)).toEqual({ todo: 0, done: 1, skipped: 4 });
+  });
+
+  it("hoàn tác đưa ngày bỏ qua về todo, giữ ghi chú và ngày đã xong", () => {
+    let s = setNote(createDefaultState(), 12, "ghi chú");
+    s = setDayStatus(s, 11, "done");
+    s = unskipStep(skipStep(s, step), step);
+    expect(stepStatusCounts(s, step)).toEqual({ todo: 4, done: 1, skipped: 0 });
+    expect(s.progress[12].note).toBe("ghi chú");
   });
 });

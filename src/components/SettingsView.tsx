@@ -5,7 +5,7 @@ import { backupFileName, parseBackup, serializeState } from "@/lib/backup";
 import { updateSettings } from "@/lib/progress";
 import { TRACK_LABEL } from "@/lib/roadmap";
 import { calendarDate, formatDateVi, isISODate, localISODate } from "@/lib/schedule";
-import { createDefaultState } from "@/lib/storage";
+import { createDefaultState, isReminderTime } from "@/lib/storage";
 import { updateUserState, useUserState } from "@/lib/store";
 import type { UserState } from "@/types";
 import { LoadingBlock, NeedsSetup } from "./NeedsSetup";
@@ -28,9 +28,15 @@ function ScheduleForm({ state, totalDays }: { state: UserState; totalDays: numbe
     state.track === "both" ? "all" : state.track,
   );
   const [minutes, setMinutes] = useState(String(state.minutesPerDay));
+  const [reminderOn, setReminderOn] = useState(state.reminderTime !== "");
+  const [reminder, setReminder] = useState(state.reminderTime || "20:00");
   const [saved, setSaved] = useState(false);
   const minutesNo = Number(minutes);
-  const valid = isISODate(startDate) && Number.isInteger(minutesNo) && minutesNo > 0;
+  const valid =
+    isISODate(startDate) &&
+    Number.isInteger(minutesNo) &&
+    minutesNo > 0 &&
+    (!reminderOn || isReminderTime(reminder));
 
   return (
     <form
@@ -39,7 +45,14 @@ function ScheduleForm({ state, totalDays }: { state: UserState; totalDays: numbe
       onSubmit={(e) => {
         e.preventDefault();
         if (!valid) return;
-        updateUserState((s) => updateSettings(s, { startDate, track, minutesPerDay: minutesNo }));
+        updateUserState((s) =>
+          updateSettings(s, {
+            startDate,
+            track,
+            minutesPerDay: minutesNo,
+            reminderTime: reminderOn ? reminder : "",
+          }),
+        );
         setSaved(true);
       }}
     >
@@ -91,6 +104,40 @@ function ScheduleForm({ state, totalDays }: { state: UserState; totalDays: numbe
           className={FIELD}
         />
       </label>
+      <fieldset className="space-y-2">
+        <legend className="font-medium">Giờ nhắc học</legend>
+        <label className="flex items-center gap-2">
+          <input
+            type="checkbox"
+            checked={reminderOn}
+            onChange={(e) => {
+              setReminderOn(e.target.checked);
+              setSaved(false);
+            }}
+            className="size-4"
+          />
+          <span>Bật giờ nhắc</span>
+        </label>
+        {reminderOn && (
+          <label className="block">
+            <span className="text-sm">Giờ nhắc mỗi ngày</span>
+            <input
+              type="time"
+              required
+              value={reminder}
+              onChange={(e) => {
+                setReminder(e.target.value);
+                setSaved(false);
+              }}
+              className={FIELD}
+            />
+          </label>
+        )}
+        <p className="text-xs text-neutral-600 dark:text-neutral-400">
+          Hiện chỉ lưu giờ bạn chọn (kèm trong bản sao lưu JSON); thông báo nhắc sẽ có ở giai đoạn
+          2.
+        </p>
+      </fieldset>
       <p className="text-sm text-neutral-600 dark:text-neutral-400" data-testid="schedule-range">
         {`Lịch hiện tại: ${formatDateVi(calendarDate(1, state))} → ${formatDateVi(calendarDate(totalDays, state))}`}
       </p>

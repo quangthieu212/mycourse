@@ -29,26 +29,55 @@ body {
 /* Tô màu code trong bài giảng (highlight.js), sáng/tối. */
 .lesson .hljs-keyword,
 .lesson .hljs-built_in,
-.lesson .hljs-selector-tag { color: #9b1c8c; }
+.lesson .hljs-selector-tag {
+  color: #9b1c8c;
+}
 .lesson .hljs-string,
-.lesson .hljs-regexp { color: #116329; }
+.lesson .hljs-regexp {
+  color: #116329;
+}
 .lesson .hljs-number,
-.lesson .hljs-literal { color: #0b5cad; }
-.lesson .hljs-comment { color: #5c6370; font-style: italic; }
+.lesson .hljs-literal {
+  color: #0b5cad;
+}
+.lesson .hljs-comment {
+  color: #5c6370;
+  font-style: italic;
+}
 .lesson .hljs-title,
-.lesson .hljs-function .hljs-title { color: #8a4b00; }
+.lesson .hljs-function .hljs-title {
+  color: #8a4b00;
+}
 .lesson .hljs-attr,
-.lesson .hljs-params { color: #953800; }
+.lesson .hljs-params {
+  color: #953800;
+}
 .dark .lesson .hljs-keyword,
 .dark .lesson .hljs-built_in,
-.dark .lesson .hljs-selector-tag { color: #ff9fe0; }
+.dark .lesson .hljs-selector-tag {
+  color: #ff9fe0;
+}
 .dark .lesson .hljs-string,
-.dark .lesson .hljs-regexp { color: #8ddb8c; }
+.dark .lesson .hljs-regexp {
+  color: #8ddb8c;
+}
 .dark .lesson .hljs-number,
-.dark .lesson .hljs-literal { color: #79c0ff; }
-.dark .lesson .hljs-comment { color: #9aa4b2; }
+.dark .lesson .hljs-literal {
+  color: #79c0ff;
+}
+.dark .lesson .hljs-comment {
+  color: #9aa4b2;
+}
 .dark .lesson .hljs-title,
-.dark .lesson .hljs-function .hljs-title { color: #f0b46a; }
+.dark .lesson .hljs-function .hljs-title {
+  color: #f0b46a;
+}
 .dark .lesson .hljs-attr,
-.dark .lesson .hljs-params { color: #ffa657; }
-.lesson .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; }
+.dark .lesson .hljs-params {
+  color: #ffa657;
+}
+.lesson .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}

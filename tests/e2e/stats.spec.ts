@@ -19,6 +19,7 @@ async function seed(page: Page) {
     checklist: {},
     shiftDays: 0,
     hiddenSteps: [],
+    reminderTime: "",
   };
   await page.goto("/");
   await page.evaluate(
@@ -84,4 +85,27 @@ test("calendar & progress ask for setup before onboarding", async ({ page }) => 
   await expect(page.getByRole("link", { name: "Thiết lập lộ trình" })).toBeVisible();
   await page.goto("/progress/");
   await expect(page.getByRole("link", { name: "Thiết lập lộ trình" })).toBeVisible();
+});
+
+test("calendar: week view lists 7 days and navigates", async ({ page }) => {
+  await seed(page);
+  await page.goto("/calendar/");
+  await page.getByRole("button", { name: "Tuần", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Tuần", exact: true })).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+
+  const list = page.locator("ol[aria-label^='Tuần']");
+  await expect(list.locator("li")).toHaveCount(7);
+  await expect(list.locator('a[aria-current="date"]')).toHaveAttribute("data-kind", "today");
+
+  const label = await page.getByTestId("calendar-week").textContent();
+  await page.getByRole("button", { name: "Tuần sau ›" }).click();
+  await expect(page.getByTestId("calendar-week")).not.toHaveText(label!);
+  await page.getByRole("button", { name: "Tuần này" }).click();
+  await expect(page.getByTestId("calendar-week")).toHaveText(label!);
+
+  await list.locator('a[aria-current="date"]').click();
+  await expect(page).toHaveURL(/\/day\/\d+\/$/);
 });

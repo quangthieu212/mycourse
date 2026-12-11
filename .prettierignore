@@ -5,3 +5,6 @@ docs
 data/roadmap.json
 playwright-report
 test-results
+
+# Bài giảng Markdown (có công thức KaTeX) — không để Prettier tự sửa
+content/days/

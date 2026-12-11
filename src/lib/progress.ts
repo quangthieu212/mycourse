@@ -143,10 +143,42 @@ export function skipDays(state: UserState, days: number[]): UserState {
   return { ...state, progress };
 }
 
+/** Các ngày của một bước, theo khoảng ngày. */
+function stepDayNos(step: Pick<Step, "dayStart" | "dayEnd">): number[] {
+  return Array.from({ length: step.dayEnd - step.dayStart + 1 }, (_, i) => step.dayStart + i);
+}
+
+/** Đánh dấu bỏ qua cả chủ đề (§5.3): mọi ngày chưa học của bước thành "skipped". */
+export function skipStep(state: UserState, step: Pick<Step, "dayStart" | "dayEnd">): UserState {
+  return skipDays(state, stepDayNos(step));
+}
+
+/** Hoàn tác bỏ qua chủ đề: các ngày "skipped" của bước trở lại "todo", giữ ghi chú. */
+export function unskipStep(state: UserState, step: Pick<Step, "dayStart" | "dayEnd">): UserState {
+  const progress = { ...state.progress };
+  for (const d of stepDayNos(step)) {
+    const prev = progress[d];
+    if (prev?.status === "skipped") progress[d] = { ...prev, status: "todo" };
+  }
+  return { ...state, progress };
+}
+
+/** Số ngày của bước theo trạng thái. */
+export function stepStatusCounts(
+  state: UserState,
+  step: Pick<Step, "dayStart" | "dayEnd">,
+): Record<DayStatus, number> {
+  const counts: Record<DayStatus, number> = { todo: 0, done: 0, skipped: 0 };
+  for (const d of stepDayNos(step)) counts[getStatus(state, d)]++;
+  return counts;
+}
+
 /** Đổi thiết lập lịch; tiến độ (progress, checklist) giữ nguyên. */
 export function updateSettings(
   state: UserState,
-  input: Partial<Pick<UserState, "startDate" | "track" | "minutesPerDay" | "shiftDays">>,
+  input: Partial<
+    Pick<UserState, "startDate" | "track" | "minutesPerDay" | "shiftDays" | "reminderTime">
+  >,
 ): UserState {
   return { ...state, ...input };
 }

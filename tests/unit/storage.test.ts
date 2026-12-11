@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { setDayStatus, setNote, toggleChecklist } from "@/lib/progress";
 import {
   createDefaultState,
+  isReminderTime,
   loadUserState,
   parseUserState,
   saveUserState,
@@ -68,5 +69,23 @@ describe("storage", () => {
     ["bad note", { progress: { 1: { status: "todo", note: 5 } } }],
   ])("rejects %s", (_label, value) => {
     expect(parseUserState(value)).toBeNull();
+  });
+});
+
+describe("reminderTime", () => {
+  it("mặc định rỗng, dữ liệu cũ không có trường vẫn đọc được", () => {
+    expect(createDefaultState().reminderTime).toBe("");
+    expect(parseUserState({ startDate: "2027-01-01" })?.reminderTime).toBe("");
+  });
+  it("chấp nhận HH:MM hợp lệ, từ chối giá trị sai", () => {
+    expect(parseUserState({ reminderTime: "07:30" })?.reminderTime).toBe("07:30");
+    expect(parseUserState({ reminderTime: "24:00" })).toBeNull();
+    expect(parseUserState({ reminderTime: "7:30" })).toBeNull();
+    expect(parseUserState({ reminderTime: 730 })).toBeNull();
+  });
+  it("isReminderTime", () => {
+    expect(isReminderTime("00:00")).toBe(true);
+    expect(isReminderTime("23:59")).toBe(true);
+    expect(isReminderTime("12:60")).toBe(false);
   });
 });

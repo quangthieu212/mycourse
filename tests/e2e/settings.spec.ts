@@ -15,6 +15,7 @@ const STATE = {
   checklist: { 1: { learn: true, practice: true, output: true } },
   shiftDays: 0,
   hiddenSteps: [],
+  reminderTime: "",
 };
 
 async function seed(page: Page, state: unknown = STATE) {
@@ -57,6 +58,25 @@ test("settings: changing start date moves the calendar, keeps progress", async (
   await expect(page.getByTestId("day-status")).toHaveText("Đã hoàn thành");
   await page.goto("/calendar/");
   await expect(page.getByTestId("calendar-month")).toHaveText("Tháng 2/2027");
+});
+
+test("settings: reminder time is saved and survives reload", async ({ page }) => {
+  await seed(page);
+  await page.goto("/settings/");
+  await page.getByLabel("Bật giờ nhắc").check();
+  await page.getByLabel("Giờ nhắc mỗi ngày").fill("06:45");
+  await page.getByRole("button", { name: "Lưu thay đổi" }).click();
+  await expect(page.getByText("Đã lưu. Tiến độ đã có được giữ nguyên.")).toBeVisible();
+
+  const saved = await page.evaluate((k) => JSON.parse(localStorage.getItem(k)!), KEY);
+  expect(saved.reminderTime).toBe("06:45");
+
+  await page.reload();
+  await expect(page.getByLabel("Giờ nhắc mỗi ngày")).toHaveValue("06:45");
+  await page.getByLabel("Bật giờ nhắc").uncheck();
+  await page.getByRole("button", { name: "Lưu thay đổi" }).click();
+  const off = await page.evaluate((k) => JSON.parse(localStorage.getItem(k)!), KEY);
+  expect(off.reminderTime).toBe("");
 });
 
 test("settings: export then import restores data", async ({ page }) => {

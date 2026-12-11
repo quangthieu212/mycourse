@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { StepSkipControl } from "@/components/StepSkipControl";
 import { TrackBadge } from "@/components/TrackBadge";
 import { getDaysOfStep, getStep, getSteps, padStepNo, parseRouteNumber } from "@/lib/roadmap";
 
@@ -48,6 +49,7 @@ export default async function StepPage({ params }: { params: Params }) {
       <p className="mt-2 text-neutral-600 dark:text-neutral-400">
         Ngày {step.dayStart}–{step.dayEnd} · {days.length} ngày
       </p>
+      <StepSkipControl step={{ dayStart: step.dayStart, dayEnd: step.dayEnd }} />
 
       {step.notes.map((note) => (
         <p

@@ -16,6 +16,7 @@ const STATE = {
   checklist: { 4: { learn: true, practice: false, output: false } },
   shiftDays: 0,
   hiddenSteps: [],
+  reminderTime: "",
 };
 
 const PAGES = [
@@ -24,6 +25,8 @@ const PAGES = [
   "/steps/1/",
   "/day/1/",
   "/day/365/",
+  "/day/38/",
+  "/day/284/",
   "/calendar/",
   "/progress/",
   "/settings/",
@@ -58,6 +61,13 @@ for (const theme of ["light", "dark"] as const) {
   test.describe(`a11y (${theme})`, () => {
     test.beforeEach(({}, info) => {
       test.skip(info.project.name !== "chromium", "chỉ quét trên desktop");
+    });
+
+    test("/calendar/ week view has no WCAG A/AA violations", async ({ page }) => {
+      await seed(page, theme);
+      await page.goto("/calendar/");
+      await page.getByRole("button", { name: "Tuần", exact: true }).click();
+      await scan(page);
     });
 
     for (const path of PAGES) {

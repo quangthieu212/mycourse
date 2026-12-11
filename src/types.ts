@@ -61,4 +61,6 @@ export interface UserState {
   /** Số ngày đã dời lịch */
   shiftDays: number;
   hiddenSteps: number[];
+  /** Giờ nhắc học "HH:MM" (24h); chuỗi rỗng = tắt. Việc gửi nhắc thuộc giai đoạn 2 (F11). */
+  reminderTime: string;
 }
