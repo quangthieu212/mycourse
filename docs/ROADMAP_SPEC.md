@@ -177,24 +177,65 @@ interface UserState {
 
 ## 8. Kế hoạch triển khai ứng dụng (sprint)
 
-| Sprint | Thời lượng | Nội dung | Tiêu chí hoàn thành |
-|---|---|---|---|
-| 0 | 1 ngày | Khởi tạo repo Next.js, Tailwind, lint, CI | Build xanh |
-| 1 | 2–3 ngày | Script phân tích tài liệu này → `roadmap.json`; kiểu dữ liệu | JSON hợp lệ, đúng 365 ngày, 18 bước |
-| 2 | 3 ngày | Trang Tổng quan, Chi tiết bước, Chi tiết ngày | Điều hướng đủ 365 ngày |
-| 3 | 3 ngày | Today, checklist, lưu tiến độ, ghi chú | Tiến độ còn sau khi tải lại |
-| 4 | 2 ngày | Lịch, trang Tiến độ, streak, heatmap | Số liệu khớp test |
-| 5 | 2 ngày | Track, dời lịch, xuất/nhập, dark mode | Test E2E các luồng chính |
-| 6 | 2 ngày | Hoàn thiện, trợ năng, triển khai | Bản chạy công khai |
-| GĐ2 | tùy chọn | Auth, đồng bộ, nhắc học, portfolio | |
+| Sprint | Thời lượng | Nội dung | Tiêu chí hoàn thành | Trạng thái |
+|---|---|---|---|---|
+| 0 | 1 ngày | Khởi tạo repo Next.js, Tailwind, lint, CI | Build xanh | ✅ Xong |
+| 1 | 2–3 ngày | Script phân tích tài liệu này → `roadmap.json`; kiểu dữ liệu | JSON hợp lệ, đúng 365 ngày, 18 bước | ✅ Xong |
+| 2 | 3 ngày | Trang Tổng quan, Chi tiết bước, Chi tiết ngày | Điều hướng đủ 365 ngày | ✅ Xong |
+| 3 | 3 ngày | Today, checklist, lưu tiến độ, ghi chú | Tiến độ còn sau khi tải lại | ✅ Xong |
+| 4 | 2 ngày | Lịch, trang Tiến độ, streak, heatmap | Số liệu khớp test | ✅ Xong |
+| 5 | 2 ngày | Track, dời lịch, xuất/nhập, dark mode | Test E2E các luồng chính | ✅ Xong |
+| 6 | 2 ngày | Hoàn thiện, trợ năng, triển khai | Bản chạy công khai | 🟡 Còn deploy (xem 8.2) |
+| GĐ2 | tùy chọn | Auth, đồng bộ, nhắc học, portfolio | | ⬜ Chưa bắt đầu |
 
 ### Tiêu chí chấp nhận (Acceptance Criteria)
-1. Có đúng 18 bước và 365 ngày, mỗi ngày thuộc đúng một bước.
-2. Đánh dấu hoàn thành một ngày cập nhật % tổng và % của bước ngay lập tức.
-3. Đổi `startDate` làm ngày lịch thay đổi, tiến độ giữ nguyên.
-4. Xuất rồi nhập lại JSON cho trạng thái giống hệt.
-5. Lọc track không làm mất dữ liệu tiến độ đã có.
-6. Streak tính đúng qua ranh giới tháng và khi bỏ qua ngày.
+- [x] 1. Có đúng 18 bước và 365 ngày, mỗi ngày thuộc đúng một bước. — `roadmap-parser.test.ts`, `roadmap.test.ts`, E2E `navigation.spec.ts`
+- [x] 2. Đánh dấu hoàn thành một ngày cập nhật % tổng và % của bước ngay lập tức. — `progress.test.ts`, E2E `progress.spec.ts`
+- [x] 3. Đổi `startDate` làm ngày lịch thay đổi, tiến độ giữ nguyên. — `reschedule.test.ts`, E2E `settings.spec.ts`
+- [x] 4. Xuất rồi nhập lại JSON cho trạng thái giống hệt. — `reschedule.test.ts`, E2E `settings.spec.ts`
+- [x] 5. Lọc track không làm mất dữ liệu tiến độ đã có. — E2E `settings.spec.ts`
+- [x] 6. Streak tính đúng qua ranh giới tháng và khi bỏ qua ngày. — `stats.test.ts`
+
+### 8.1 Checklist MVP (cập nhật 2026-12-11)
+
+**Tính năng (§2.1, §5)**
+- [x] F1 Tổng quan: 18 thẻ, track, khoảng ngày, % hoàn thành, lọc track
+- [x] F2 Hôm nay: bài học, checklist Học / Thực hành / Đầu ra, *Hoàn thành*, *Bỏ qua*, *Dời lịch* (dồn lịch / bỏ qua ngày ít quan trọng)
+- [x] F3 Chi tiết ngày: nội dung, checklist, ghi chú, điều hướng trước/sau, bài giảng đủ 365 ngày (`content/days/`)
+- [x] Chi tiết bước: bảng ngày, chủ đề, cảnh báo bước 12/13/18, nút *đánh dấu bỏ qua chủ đề* (có xác nhận và hoàn tác)
+- [x] F4 Lịch: xem theo tháng và theo tuần, màu theo trạng thái, nhấn để mở ngày
+- [x] F5 Tiến độ: % tổng / theo bước / theo tháng, streak, heatmap, số ngày trễ
+- [x] F6 Chọn track: lọc, ẩn bước không ưu tiên, gợi ý bỏ qua theo track
+- [x] F7 Ghi chú Markdown theo ngày
+- [x] F8 Lưu `localStorage`, xuất/nhập JSON, nhập sai định dạng không ghi đè dữ liệu
+- [x] F9 Responsive, dark mode
+- [x] Cài đặt: ngày bắt đầu, track, thời lượng/ngày, giờ nhắc (chỉ lưu — nhắc thật ở F11), xuất/nhập, đặt lại
+- [x] Onboarding 3 bước khi chưa có `startDate`; trang 404
+
+**Phi chức năng (§7)**
+- [x] Lighthouse ≥ 90 (mobile, 2026-12-11): `/` 98 · `/today/` 97 · `/day/1/` 91 · `/calendar/` 96 · `/progress/` 95; trợ năng / best practices / SEO đều 100
+- [ ] Tải trang đầu < 2 giây trên 4G — LCP giả lập 2,1–3,2 s (chậm nhất `/day/1/`, nghi do CSS KaTeX chặn render)
+- [x] Trợ năng WCAG 2.1 A/AA: quét axe-core sáng + tối trên mọi trang chính, gồm lịch tuần và các ngày có checklist/code
+- [x] Không thu thập dữ liệu cá nhân; dữ liệu nằm trên thiết bị
+- [x] Tiếng Việt mặc định
+- [ ] Chuẩn bị i18n tiếng Anh (tách chuỗi giao diện)
+- [ ] Offline sau lần tải đầu (PWA, tùy chọn)
+
+**Chất lượng / CI**
+- [x] Lint, typecheck, `format:check` sạch (bài giảng Markdown nằm trong `.prettierignore`)
+- [x] Unit test: 445 pass · E2E: 69 pass (desktop + mobile)
+
+### 8.2 Việc còn lại (theo thứ tự ưu tiên)
+
+| # | Việc | Ghi chú | Trạng thái |
+|---|---|---|---|
+| 1 | Tạo repo GitHub, thêm remote, push | Cần người dùng tạo repo | ⬜ |
+| 2 | Bật GitHub Pages (Source: GitHub Actions), kiểm tra bản công khai | Hoàn tất Sprint 6 | ⬜ |
+| 3 | Giảm LCP `/day/N/` (tải CSS KaTeX không chặn render / chỉ khi bài có công thức) | Đạt mục tiêu < 2 s | ⬜ |
+| 4 | Tách chuỗi giao diện ra file từ điển (chuẩn bị i18n) | §7 | ⬜ |
+| 5 | PWA offline (service worker cache `out/`) | §7, tùy chọn | ⬜ |
+| 6 | Trường `resources` cho từng ngày | §12 | ⬜ |
+| 7 | Giai đoạn 2: F11 nhắc học (dùng `reminderTime` đã lưu) → F15 huy hiệu → F13 portfolio → F14 quiz → F16 chia sẻ → F10 đồng bộ | §2.2 | ⬜ |
 
 ### Quy tắc phân tích tài liệu (cho `parse-roadmap-md.ts`)
 - Mỗi bước bắt đầu bằng dòng `## Bước NN — Tên`.
