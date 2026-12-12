@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useState } from "react";
 import {
   getChecklist,
@@ -11,7 +12,13 @@ import {
 } from "@/lib/progress";
 import { updateUserState, useUserState } from "@/lib/store";
 import type { ChecklistKey, DayStatus } from "@/types";
-import { MarkdownView } from "./MarkdownView";
+
+// react-markdown + remark (~47 kB gzip) chỉ cần khi xem trước ghi chú,
+// nên tách ra chunk riêng thay vì nạp sẵn trên /today và /day/*.
+const MarkdownView = dynamic(() => import("./MarkdownView").then((m) => m.MarkdownView), {
+  ssr: false,
+  loading: () => <p className="text-sm text-neutral-500 dark:text-neutral-400">Đang tải…</p>,
+});
 
 const CHECKLIST_ITEMS: { key: ChecklistKey; label: string }[] = [
   { key: "learn", label: "Học" },
